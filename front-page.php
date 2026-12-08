@@ -11,13 +11,22 @@ get_header();
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="hero-kicker">Business development for</p>
-          <h1 id="hero-title">Contractors, Indigenous partners, and industrial businesses in Western Canada.</h1>
+          <h1 id="hero-title">Contractors, Indigenous partners, and industrial businesses in <span>Western Canada.</span></h1>
           <p class="hero-lede">We help good companies get in front of the right buyers, on the right projects, at the right time.</p>
           <div class="hero-actions">
             <a class="button button-gold" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call</a>
             <a class="hero-call" href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Or call <?php echo esc_html( bigfoot_phone() ); ?></a>
           </div>
         </div>
+        <aside class="hero-aside" aria-label="How Bigfoot BDS helps">
+          <p class="hero-aside-eyebrow"><span aria-hidden="true"></span>Access is the advantage</p>
+          <p class="hero-aside-title">From first conversation to <em>real opportunity.</em></p>
+          <ul>
+            <li><span>01</span>Market intelligence</li>
+            <li><span>02</span>Right-fit introductions</li>
+            <li><span>03</span>Project-ready support</li>
+          </ul>
+        </aside>
         <div class="hero-foot">
           <p><span class="small-rule" aria-hidden="true"></span>Hope, BC <span class="foot-divider">/</span> Serving Western Canada</p>
           <p class="hero-media-note">Illustrative landscape footage · Mixkit Free License</p>
