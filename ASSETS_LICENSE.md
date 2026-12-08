@@ -15,6 +15,7 @@ The earlier illustrative worksite stock clips were removed from the refreshed pa
 - `assets/bigfoot-mark.svg` is the new text-free forest-and-footprint mark used in the header and footer so the wordmark is not duplicated beside the logo.
 - `assets/videos/*.jpg` are locally cached thumbnails for the matching videos on the [Bigfoot BDS YouTube channel](https://www.youtube.com/@BigfootBDS). Each poster links to, and on click may embed, its corresponding channel video. Keep the link/attribution to the original video if reusing these thumbnails.
 
-## Typeface
+## Typefaces
 
-- `assets/fonts/archivo-latin.woff2` is the self-hosted Latin Archivo webfont from Google Fonts. Its included `assets/fonts/ARCHIVO-OFL.txt` is the SIL Open Font License text for Archivo.
+- `assets/fonts/source-sans-3-latin-wght-*.woff2` is the self-hosted Latin variable Source Sans 3 family (Fontsource package `@fontsource-variable/source-sans-3` 5.3.2). It is used for body copy and interface text. `SOURCE-SANS-3-OFL.txt` contains its SIL Open Font License.
+- `assets/fonts/newsreader-latin-wght-*.woff2` is the self-hosted Latin variable Newsreader family (Fontsource package `@fontsource-variable/newsreader` 5.3.1). It is used for editorial headings and quotations. `NEWSREADER-OFL.txt` contains its SIL Open Font License.
