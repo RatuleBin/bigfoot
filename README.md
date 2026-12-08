@@ -1,6 +1,6 @@
 # Bigfoot BDS WordPress Theme
 
-A classic WordPress theme converted from the original responsive Bigfoot BDS single-page site. The visual design, local media, video archive, responsive navigation, motion controls, FAQs, and section navigation are retained.
+A classic WordPress theme converted from the current Bigfoot BDS site content. It keeps the six public sections in one responsive landing page, replaces the duplicate text logo with a text-free forest/footprint mark, and includes a custom 12-second motion graphic built from the published team locations, values, and working process.
 
 ## Install
 

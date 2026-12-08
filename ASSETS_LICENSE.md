@@ -1,20 +1,18 @@
 # Asset sources and license notes
 
-The source pages below identify each Mixkit clip as a free download under the **Mixkit Stock Video Free License**, for commercial or personal use. The Mixkit license page describes its Free License clips as usable in commercial projects. These records were checked on 8 December 2026; re-check the individual item page and license before production use.
+## Video and motion graphics
 
-## Stock video and posters
-
-| Local files | Source item | Use |
+| Local files | Source | Use |
 | --- | --- | --- |
-| `assets/media/forest-aerial.mp4`, `forest-aerial.jpg` | [Forest covered by a mist seen from the air — Mixkit item 28343](https://mixkit.co/free-stock-video/forest-covered-by-a-mist-seen-from-the-air-28343/) | Muted looping hero footage and local poster. Item page marks the download for commercial or personal use under the Free License. |
-| `assets/media/site-walk.mp4`, `site-walk.jpg` | [Construction workers at a house under construction — Mixkit item 1459](https://mixkit.co/free-stock-video/construction-workers-at-a-house-under-construction-1459/) | Click-to-play illustrative footage of a crew reviewing plans at a worksite. Item page marks the download for commercial or personal use under the Free License. |
-| `assets/media/excavator.mp4`, `excavator.jpg` | [Excavation crane lifts a rock into a truck — Mixkit item 4069](https://mixkit.co/free-stock-video/excavation-crane-lifts-a-rock-into-a-truck-4069/) | Click-to-play illustrative excavation footage. The local MP4 is a 14-second, re-encoded excerpt of the Mixkit clip; the poster is a frame from that excerpt. Item page marks the download for commercial or personal use under the Free License. |
+| `assets/media/forest-aerial.mp4`, `forest-aerial.jpg` | [Forest covered by a mist seen from the air — Mixkit item 28343](https://mixkit.co/free-stock-video/forest-covered-by-a-mist-seen-from-the-air-28343/) | Muted looping hero footage and its poster. Mixkit item page marks the clip for commercial or personal use under the Free License. Re-check the current license before production use. |
+| `assets/media/bigfoot-human-story.mp4`, `bigfoot-human-story.jpg` | Original Bigfoot BDS motion graphic, created for this theme | 12-second, silent, custom typography-and-line-art animation. It uses the current site's “listen, find the right fit, make the introduction, stay with the work” sequence and the published “five right people than fifty wrong ones” statement. It depicts no real people and uses no stock footage. The poster is a frame from the animation. |
 
-License details: [Mixkit video licenses](https://mixkit.co/license/#videoFree). The visible captions identify the two worksite clips as illustrative stock footage; they are not represented as footage of Bigfoot or its clients. The Free License does not require attribution, but keeping this record is recommended.
+The earlier illustrative worksite stock clips were removed from the refreshed page and theme package to make room for the original motion graphic and real team details.
 
 ## Bigfoot identity and channel thumbnails
 
-- `assets/bigfoot-original-logo.png` is the source logo from Bigfoot BDS’s current public website. `assets/bigfoot-logo-web.png` is a resized local copy used in the page.
+- `assets/bigfoot-original-logo.png` and `assets/bigfoot-logo-web.png` are the source and web-sized logo artwork from Bigfoot BDS's public site. They remain in the repository as source files.
+- `assets/bigfoot-mark.svg` is the new text-free forest-and-footprint mark used in the header and footer so the wordmark is not duplicated beside the logo.
 - `assets/videos/*.jpg` are locally cached thumbnails for the matching videos on the [Bigfoot BDS YouTube channel](https://www.youtube.com/@BigfootBDS). Each poster links to, and on click may embed, its corresponding channel video. Keep the link/attribution to the original video if reusing these thumbnails.
 
 ## Typeface

@@ -18,14 +18,14 @@ get_header();
             <a class="hero-call" href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Or call <?php echo esc_html( bigfoot_phone() ); ?></a>
           </div>
         </div>
-        <aside class="hero-aside" aria-label="How Bigfoot BDS helps">
-          <p class="hero-aside-eyebrow"><span aria-hidden="true"></span>Access is the advantage</p>
-          <p class="hero-aside-title">From first conversation to <em>real opportunity.</em></p>
+        <aside class="hero-aside" aria-label="Meet the Bigfoot BDS team">
+          <p class="hero-aside-eyebrow"><span aria-hidden="true"></span>The people behind the work</p>
+          <p class="hero-aside-title">Real conversations. <em>Real relationships.</em></p>
           <ul>
-            <li><span>01</span>Market intelligence</li>
-            <li><span>02</span>Right-fit introductions</li>
-            <li><span>03</span>Project-ready support</li>
+            <li><span>SW</span><strong>Steven Williams</strong><small>Founder · Hope, BC</small></li>
+            <li><span>LE</span><strong>Leanne Enns</strong><small>Prince Rupert, BC</small></li>
           </ul>
+          <p class="hero-aside-note">A small team, close to the work.</p>
         </aside>
         <div class="hero-foot">
           <p><span class="small-rule" aria-hidden="true"></span>Hope, BC <span class="foot-divider">/</span> Serving Western Canada</p>
@@ -136,15 +136,15 @@ get_header();
         </div>
         <figure class="local-film" data-local-media>
           <div class="local-film-frame">
-            <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/site-walk.jpg') ); ?>" aria-label="Illustrative footage of a construction crew reviewing plans at a worksite">
-              <source src="<?php echo esc_url( bigfoot_asset('assets/media/site-walk.mp4') ); ?>" type="video/mp4">
+            <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.jpg') ); ?>" aria-label="Original animated story about how Bigfoot BDS listens, finds a fit, makes introductions, and supports the work">
+              <source src="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.mp4') ); ?>" type="video/mp4">
             </video>
-            <button class="local-play" type="button" data-local-play aria-label="Play illustrative construction-site footage">
+            <button class="local-play" type="button" data-local-play aria-label="Play the Bigfoot BDS animated story">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
             </button>
-            <span class="film-stamp">Illustrative footage</span>
+            <span class="film-stamp">A 12-second original motion story</span>
           </div>
-          <figcaption>Construction crew reviewing plans at a worksite. Stock footage under Mixkit’s Free License.</figcaption>
+          <figcaption>Listen first. Find the right fit. Make the introduction. Stay with the work.</figcaption>
         </figure>
       </div>
     </section>
@@ -240,30 +240,36 @@ get_header();
         <div class="experience-copy">
           <p class="eyebrow">Our experience</p>
           <h2 id="experience-title">About Bigfoot BDS</h2>
-          <p>Bigfoot Business Development Strategies is a business development firm headquartered in Hope, British Columbia. We serve contractors, Indigenous partners, and industrial businesses throughout Western Canada.</p>
-          <p>Our base moved to Hope in 2026 after a decade based in British Columbia’s Northwest, in Prince Rupert and Kitimat. That decade built the relationships this business runs on, and Leanne is still on the ground in Prince Rupert.</p>
-          <h3>The team</h3>
-          <ul class="team-list">
-            <li><strong>Steven Williams</strong><span>Hope, BC · Founder · Business development, market entry, and partnerships.</span></li>
-            <li><strong>Leanne Enns</strong><span>Prince Rupert, BC · Northwest presence, Indigenous partnerships, and regional relationships.</span></li>
-          </ul>
+          <p>We are a business development team based in Hope, British Columbia. We work with contractors, Indigenous partners, and industrial businesses across Western Canada.</p>
+          <p>In 2026, we moved our base to Hope after a decade in Prince Rupert and Kitimat. Those years built relationships we still rely on.</p>
           <p class="credibility"><strong>How we work:</strong> credibility over size. We would rather introduce you to five right people than fifty wrong ones, and we will tell you when a pursuit is not worth your money.</p>
           <a class="text-link" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <div class="experience-media">
-          <figure class="local-film experience-film" data-local-media>
-            <div class="local-film-frame">
-              <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/excavator.jpg') ); ?>" aria-label="Illustrative footage of an excavation crane moving rock at a worksite">
-                <source src="<?php echo esc_url( bigfoot_asset('assets/media/excavator.mp4') ); ?>" type="video/mp4">
-              </video>
-              <button class="local-play" type="button" data-local-play aria-label="Play illustrative excavation footage">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
-              </button>
-              <span class="film-stamp">Illustrative footage</span>
+          <div class="region-card">
+            <div class="region-card-heading">
+              <p class="eyebrow">The people behind the work</p>
+              <span>Western Canada</span>
             </div>
-            <figcaption>Excavation crane at work. Stock footage under Mixkit’s Free License.</figcaption>
-          </figure>
-          <div class="experience-note"><span>Hope, BC</span><span class="note-rule" aria-hidden="true"></span><span>Prince Rupert and Kitimat</span></div>
+            <svg class="region-route" viewBox="0 0 620 250" aria-hidden="true">
+              <path class="region-contour" d="M26 170c64-87 128 25 188-31s101-113 167-61 103 43 213-38M21 204c61-82 128 22 187-25s104-100 169-48 102 39 222-35"/>
+              <path class="region-route-base" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
+              <path class="region-route-line" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
+              <circle class="region-point region-point-hope" cx="106" cy="164" r="10"/>
+              <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
+            </svg>
+            <div class="region-people">
+              <div class="region-person">
+                <span class="region-avatar" aria-hidden="true">SW</span>
+                <div><strong>Steven Williams</strong><span>Founder · Hope, BC</span></div>
+              </div>
+              <div class="region-person">
+                <span class="region-avatar region-avatar-leaf" aria-hidden="true">LE</span>
+                <div><strong>Leanne Enns</strong><span>Prince Rupert, BC</span></div>
+              </div>
+            </div>
+            <p class="region-card-note">A decade in the Northwest built the relationships this business runs on. Leanne is still on the ground in Prince Rupert.</p>
+          </div>
         </div>
       </div>
     </section>
