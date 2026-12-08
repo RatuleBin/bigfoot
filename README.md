@@ -1,38 +1,37 @@
-# Bigfoot BDS — Design 1 reference build
+# Bigfoot BDS WordPress Theme
 
-A responsive, single-page implementation of the user-selected pasted reference. The layout uses a compact utility bar and navigation, a muted forest-video opener, a sector ticker, editorial sections, a flat seven-service list, the Indigenous-partnership feature, two intake/contact forms, an experience section, four working steps, the YouTube archive, FAQs, and a complete contact/footer area.
+A classic WordPress theme converted from the original responsive Bigfoot BDS single-page site. The visual design, local media, video archive, responsive navigation, motion controls, FAQs, and section navigation are retained.
 
-## Preview
+## Install
 
-Open `index.html` in a browser, or run a local server from this folder:
+1. Upload `bigfoot-bds-wordpress-theme.zip` in **Appearance → Themes → Add New → Upload Theme**. You can also copy this repository into `wp-content/themes/bigfoot-bds/`.
+2. Activate **Bigfoot BDS**.
+3. Set a static homepage in **Settings → Reading** if your installation already has other pages. The theme's `front-page.php` renders the complete landing page on the front page.
+4. Create and assign a menu under **Appearance → Menus → Manage Locations → Primary navigation**. If no menu is assigned, the theme provides section links automatically.
+5. Update the phone, contact email, and booking URL in **Appearance → Customize → Bigfoot contact details**. The WordPress site icon can be set under **Appearance → Customize → Site Identity**.
+
+The homepage content is authored in `front-page.php`; use the WordPress editor for standard pages and posts. The static prototype remains available at `index.html` for a no-WordPress preview.
+
+## Contact forms
+
+The partner and website-review forms submit through WordPress and use `wp_mail()` to send messages to the configured contact email. The handler includes nonce verification, server-side validation and sanitization, and a honeypot field. Configure a working mail transport (often an SMTP plugin) on the WordPress host before launch; no form data is stored by this theme.
+
+## Theme files
+
+- `style.css` — WordPress theme metadata.
+- `functions.php` — theme supports, asset enqueueing, Customizer controls, navigation, and form processing.
+- `header.php`, `footer.php`, `front-page.php` — site shell and landing page.
+- `index.php`, `page.php` — standard WordPress content fallbacks.
+- `styles.css`, `main.js` — original responsive styles and interactions.
+- `assets/` — bundled logo, font, video, and poster assets. License notes are in `ASSETS_LICENSE.md`.
+- `CONTENT_AUDIT.md` — content checklist retained from the design build.
+
+## Local static preview
+
+To preview the original static prototype without a WordPress installation:
 
 ```bash
 python3 -m http.server 4173 --bind 0.0.0.0
 ```
 
-## Project files
-
-- `index.html` — semantic page content and all locally rendered archive cards.
-- `styles.css` — responsive styles, locally hosted Archivo type, motion preferences and mobile layout.
-- `main.js` — mobile navigation, motion toggle, click-to-play local footage and YouTube embeds, form mail drafts, and current-year footer.
-- `assets/bigfoot-original-logo.png` — source logo; `assets/bigfoot-logo-web.png` is a smaller web copy used by the page.
-- `assets/media/` — Mixkit Free License video clips and local poster images used for the forest hero, construction footage and excavation footage.
-- `assets/videos/` — local thumbnails for Bigfoot BDS YouTube videos.
-- `assets/fonts/archivo-latin.woff2` and `ARCHIVO-OFL.txt` — self-hosted Archivo font and SIL Open Font License.
-- `CONTENT_AUDIT.md` — page-by-page source-content checklist.
-- `ASSETS_LICENSE.md` — media/font/logo source and license notes.
-
-## Reference behavior
-
-- The forest background is muted and has an in-page play/pause control. It starts automatically only on larger screens when reduced motion is not requested. On mobile and for reduced-motion visitors, it starts as a still poster and can be played manually.
-- The sector ticker stops for reduced-motion preferences.
-- The site-walk and excavation Mixkit clips are muted and do not load until a visitor selects Play.
-- Bigfoot YouTube players use `youtube-nocookie.com` and are inserted only after a visitor activates a local poster. Without JavaScript, poster links still lead to the original YouTube videos.
-- Both forms keep the reference fields and open an email draft to `steve@bigfootbds.com`; this static concept does not send or store form data. Connect a production form handler before launch.
-- No remote fonts, CSS, scripts, or stock images are required for the page preview. The YouTube iframe connects externally only after an explicit play action; contact/calendar/map links also leave the page.
-
-## Brand and copy
-
-The palette follows the current Bigfoot logo: forest `#204C39`, green `#295F48`, leaf `#859F3D`, and gold `#F7DC78`. The copy was checked against Bigfoot BDS’s six canonical public pages on 8 December 2026. See the audit for what is carried over and where repeated shared text is consolidated.
-
-This is an independent redesign concept, not the official Bigfoot BDS website.
+Then open `/` in a browser. The theme itself requires a WordPress 6.0+ installation and PHP 7.4+.
