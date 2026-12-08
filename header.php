@@ -8,7 +8,8 @@
   <meta name="theme-color" content="#204c39">
   <?php if ( is_front_page() ) : ?>
     <meta name="description" content="Bigfoot BDS works with contractors, Indigenous partners and industrial businesses across Western Canada on market development, partnerships and project opportunities.">
-    <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/fonts/archivo-latin.woff2' ) ); ?>" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/fonts/source-sans-3-latin-wght-normal.woff2' ) ); ?>" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/fonts/newsreader-latin-wght-normal.woff2' ) ); ?>" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/media/forest-aerial.jpg' ) ); ?>" as="image" fetchpriority="high">
   <?php endif; ?>
   <script>document.documentElement.classList.add('js');</script>

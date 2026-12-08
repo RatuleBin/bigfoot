@@ -22,7 +22,7 @@ The partner and website-review forms submit through WordPress and use `wp_mail()
 - `functions.php` — theme supports, asset enqueueing, Customizer controls, navigation, and form processing.
 - `header.php`, `footer.php`, `front-page.php` — site shell and landing page.
 - `index.php`, `page.php` — standard WordPress content fallbacks.
-- `styles.css`, `main.js` — original responsive styles and interactions.
+- `styles.css`, `main.js` — responsive styles and interactions. Typography is self-hosted: the humanist Source Sans 3 family for interface/body text, paired with Newsreader for editorial headings.
 - `assets/` — bundled logo, font, video, and poster assets. License notes are in `ASSETS_LICENSE.md`.
 - `CONTENT_AUDIT.md` — content checklist retained from the design build.
 
