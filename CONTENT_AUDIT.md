@@ -35,6 +35,6 @@ The redesign includes 12 researched full-video links and 14 recent Shorts, with 
 
 - Seven service rows, six homepage capability bullets, four FAQ items, 12 unique full-video IDs and 14 Shorts are in the page.
 - All intake fields and required/optional states have been retained from the current pages.
-- The local site-walk and excavation clips are clearly labeled as illustrative stock footage; they are not presented as Bigfoot client footage.
-- The form controls are a static concept and open a prepared email draft. They do not submit to a server or store visitor data.
+- The hero retains a licensed, clearly illustrative forest aerial. The worksite stock clips have been removed; an original 12-second motion graphic now tells the Bigfoot BDS process without pretending to show clients or team members.
+- The static prototype forms open an email draft and do not store visitor data. The WordPress theme forms submit through `wp_mail()` after server-side validation.
 - The palette uses sampled current-logo greens `#204C39`, `#295F48`, `#859F3D` and gold `#F7DC78`. No pictographic emoji or decorative Unicode arrows are used.

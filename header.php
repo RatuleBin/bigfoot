@@ -31,8 +31,7 @@
   <div class="nav-shell">
     <div class="nav-inner">
       <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Bigfoot Business Development Strategies home">
-        <img src="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-logo-web.png' ) ); ?>" alt="" width="48" height="48">
-        <span class="brand-type"><strong>BIGFOOT</strong><small>Business Development Strategies</small></span>
+        <img class="brand-mark" src="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-mark.svg' ) ); ?>" alt="" width="52" height="52">
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
         <span></span><span></span><span></span>

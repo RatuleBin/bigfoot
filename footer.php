@@ -1,7 +1,7 @@
 <?php /** Theme footer. */ ?>
   <footer class="site-footer">
     <div class="container footer-main">
-      <a class="footer-brand" href="#top" aria-label="Bigfoot BDS home"><img src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-logo-web.png') ); ?>" alt="" width="48" height="48"><span><strong>BIGFOOT</strong><small>Business Development Strategies</small></span></a>
+      <a class="footer-brand" href="#top" aria-label="Bigfoot BDS home"><img class="brand-mark" src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-mark.svg') ); ?>" alt="" width="52" height="52"></a>
       <div class="footer-about">
         <h2>About Company</h2>
         <p>Hope, BC Canada</p>
