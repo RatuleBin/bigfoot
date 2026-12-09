@@ -49,6 +49,7 @@ function bigfoot_primary_menu_fallback() {
 	$items = array(
 		'#services'             => __( 'Services', 'bigfoot-bds' ),
 		'#experience'           => __( 'Our experience', 'bigfoot-bds' ),
+		'#how-we-work'          => __( 'How we work', 'bigfoot-bds' ),
 		'#indigenous'           => __( 'Indigenous partnerships', 'bigfoot-bds' ),
 		'#partner-with-bigfoot' => __( 'Partner with Bigfoot', 'bigfoot-bds' ),
 		'#videos'               => __( 'Videos', 'bigfoot-bds' ),
