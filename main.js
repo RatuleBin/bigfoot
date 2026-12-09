@@ -127,7 +127,7 @@
     else narrowViewport.addListener(handleViewport);
   }
 
-  // Local Mixkit clips do not fetch or play until the visitor asks for them.
+  // Local video clips do not fetch or play until the visitor asks for them.
   document.querySelectorAll("[data-local-media]").forEach((media) => {
     const frame = media.querySelector(".local-film-frame");
     const video = media.querySelector("video.local-video");
@@ -195,6 +195,73 @@
       window.location.href = `mailto:${recipient}?subject=${subject}&body=${encodeURIComponent(body)}`;
     });
   });
+
+  // Reveal content in a calm, intentional rhythm as each section enters view.
+  // Nothing is hidden unless the observer is available and motion is allowed.
+  if (!reduceMotion.matches && "IntersectionObserver" in window) {
+    const revealGroups = [
+      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .local-film, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .partner-form-panel, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
+      [".service-row, .steps-list li, .video-card, .faq-item", 90],
+    ];
+    const revealNodes = new Map();
+    revealGroups.forEach(([selector, stagger]) => {
+      document.querySelectorAll(selector).forEach((node, index) => {
+        if (revealNodes.has(node)) return;
+        revealNodes.set(node, Math.min(index % 4, 3) * stagger);
+      });
+    });
+
+    if (revealNodes.size) {
+      revealNodes.forEach((delay, node) => {
+        node.classList.add("reveal-item");
+        node.style.setProperty("--reveal-delay", `${delay}ms`);
+      });
+      document.querySelectorAll(".steps-list").forEach((list) => list.classList.add("reveal-item"));
+      document.documentElement.classList.add("scroll-reveal-ready");
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: "0px 0px -7% 0px", threshold: 0.12 });
+
+      document.querySelectorAll(".reveal-item").forEach((node) => revealObserver.observe(node));
+    }
+  }
+
+  // A restrained pointer parallax adds depth to the landscape without
+  // affecting touch screens or visitors who prefer reduced motion.
+  const hero = document.querySelector(".hero");
+  const finePointer = window.matchMedia("(pointer: fine)");
+  if (hero && !reduceMotion.matches && finePointer.matches) {
+    let framePending = false;
+    let driftX = 0;
+    let driftY = 0;
+    const paintHeroDrift = () => {
+      hero.style.setProperty("--hero-drift-x", `${driftX}px`);
+      hero.style.setProperty("--hero-drift-y", `${driftY}px`);
+      framePending = false;
+    };
+    hero.addEventListener("pointermove", (event) => {
+      const bounds = hero.getBoundingClientRect();
+      driftX = ((event.clientX - bounds.left) / bounds.width - 0.5) * -10;
+      driftY = ((event.clientY - bounds.top) / bounds.height - 0.5) * -7;
+      if (!framePending) {
+        framePending = true;
+        window.requestAnimationFrame(paintHeroDrift);
+      }
+    }, { passive: true });
+    hero.addEventListener("pointerleave", () => {
+      driftX = 0;
+      driftY = 0;
+      if (!framePending) {
+        framePending = true;
+        window.requestAnimationFrame(paintHeroDrift);
+      }
+    }, { passive: true });
+  }
 
   const year = document.querySelector("#current-year");
   if (year) year.textContent = String(new Date().getFullYear());
