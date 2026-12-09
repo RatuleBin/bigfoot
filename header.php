@@ -5,6 +5,9 @@
 <head>
   <meta charset="<?php bloginfo( 'charset' ); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <?php if ( ! has_site_icon() ) : ?>
+    <link rel="icon" href="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-logo.png' ) ); ?>" type="image/png">
+  <?php endif; ?>
   <meta name="theme-color" content="#204c39">
   <?php if ( is_front_page() ) : ?>
     <meta name="description" content="Bigfoot BDS works with contractors, Indigenous partners and industrial businesses across Western Canada on market development, partnerships and project opportunities.">
@@ -31,8 +34,8 @@
   </div>
   <div class="nav-shell">
     <div class="nav-inner">
-      <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Bigfoot Business Development Strategies home">
-        <img class="brand-mark" src="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-mark.svg' ) ); ?>" alt="" width="52" height="52">
+      <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Bigfoot BDS home">
+        <img class="brand-logo" src="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-logo.png' ) ); ?>" alt="" width="72" height="72">
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
         <span></span><span></span><span></span>

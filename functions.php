@@ -48,9 +48,9 @@ add_action( 'wp_enqueue_scripts', 'bigfoot_enqueue_assets' );
 function bigfoot_primary_menu_fallback() {
 	$items = array(
 		'#services'             => __( 'Services', 'bigfoot-bds' ),
+		'#experience'           => __( 'Our experience', 'bigfoot-bds' ),
 		'#indigenous'           => __( 'Indigenous partnerships', 'bigfoot-bds' ),
 		'#partner-with-bigfoot' => __( 'Partner with Bigfoot', 'bigfoot-bds' ),
-		'#experience'           => __( 'Our experience', 'bigfoot-bds' ),
 		'#videos'               => __( 'Videos', 'bigfoot-bds' ),
 		'#contact'              => __( 'Contact', 'bigfoot-bds' ),
 	);
