@@ -37,9 +37,10 @@
     if (typeof mobileMenuQuery.addEventListener === "function") mobileMenuQuery.addEventListener("change", resetMenuOnViewportChange);
     else mobileMenuQuery.addListener(resetMenuOnViewportChange);
 
-    const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
+    const navLinks = [...nav.querySelectorAll('a[href^="#"]')]
+      .filter((link) => link.getAttribute("href").length > 1);
     const observedSections = navLinks
-      .map((link) => document.querySelector(link.getAttribute("href")))
+      .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
       .filter((section) => section && section.id);
 
     if ("IntersectionObserver" in window) {
