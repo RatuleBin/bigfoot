@@ -1370,3 +1370,122 @@ h2 { font-family: var(--display); font-optical-sizing: auto; }
 @media (prefers-reduced-motion: reduce) {
   .region-route-line { animation: none; stroke-dasharray: none; }
 }
+
+/* Agency-level motion: purposeful, lightweight, and respectful of preferences. */
+@keyframes hero-enter {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(5px); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); }
+}
+@keyframes hero-mark-in {
+  0% { opacity: 0; transform: translate3d(22px, -38%, 0) rotate(1deg); }
+  100% { opacity: 1; transform: translate3d(0, -38%, 0) rotate(0); }
+}
+@keyframes accent-draw {
+  to { background-size: 100% 3px; }
+}
+@keyframes button-glint {
+  to { transform: translateX(120%); }
+}
+@keyframes video-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(247,220,120,.32), 0 5px 18px rgba(0,0,0,.24); }
+  60% { box-shadow: 0 0 0 13px rgba(247,220,120,0), 0 5px 18px rgba(0,0,0,.24); }
+}
+
+html.js .hero-kicker { animation: hero-enter .75s cubic-bezier(.2,.7,.2,1) both; }
+html.js .hero h1 { animation: hero-enter .9s .12s cubic-bezier(.2,.7,.2,1) both; }
+html.js .hero h1 span {
+  background-image: linear-gradient(var(--gold), var(--gold));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0 3px;
+  padding-bottom: 5px;
+  animation: accent-draw .7s .95s ease-out forwards;
+}
+html.js .hero-lede { animation: hero-enter .8s .28s cubic-bezier(.2,.7,.2,1) both; }
+html.js .hero-actions { animation: hero-enter .8s .4s cubic-bezier(.2,.7,.2,1) both; }
+html.js .hero-aside { animation: hero-mark-in .9s .35s cubic-bezier(.2,.7,.2,1) both; }
+html.js .hero-foot { animation: hero-enter .7s .55s cubic-bezier(.2,.7,.2,1) both; }
+.hero-video {
+  transform: scale(1.035) translate3d(var(--hero-drift-x, 0px), var(--hero-drift-y, 0px), 0);
+  transition: transform .65s cubic-bezier(.2,.7,.2,1);
+  will-change: transform;
+}
+.brand img.brand-mark { transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.brand:hover img.brand-mark,
+.footer-brand:hover img.brand-mark { transform: rotate(-4deg) scale(1.04); }
+
+.button,
+.nav-cta { position: relative; isolation: isolate; overflow: hidden; }
+.button::after,
+.nav-cta::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  transform: translateX(-120%);
+  background: linear-gradient(105deg, transparent 25%, rgba(255,255,255,.28) 50%, transparent 75%);
+  transition: transform .65s cubic-bezier(.2,.7,.2,1);
+}
+.button:hover::after,
+.nav-cta:hover::after { transform: translateX(120%); }
+.button-gold:hover { transform: translateY(-3px); }
+.button-dark:hover,
+.nav-cta:hover { transform: translateY(-2px); }
+
+/* Scroll reveal is opt-in from JS; without JS all content remains visible. */
+html.scroll-reveal-ready .reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0) scale(.99);
+  filter: blur(2px);
+  transition:
+    opacity .7s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms),
+    transform .75s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms),
+    filter .7s ease var(--reveal-delay, 0ms);
+}
+html.scroll-reveal-ready .reveal-item.is-visible,
+html.scroll-reveal-ready .reveal-item:focus-within {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: blur(0);
+}
+html.scroll-reveal-ready .video-card.is-visible:hover { transform: translate3d(0, -4px, 0); }
+.region-route-line { animation: none; }
+.region-card.is-visible .region-route-line { animation: route-draw 9s linear infinite; }
+.steps-list::before {
+  position: absolute;
+  z-index: 1;
+  top: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  content: "";
+  background: var(--leaf);
+  transition: width 1.35s cubic-bezier(.2,.7,.2,1) .2s;
+}
+.steps-list.is-visible::before { width: 100%; }
+.local-play { animation: video-pulse 2.8s 1.2s ease-out infinite; }
+.local-play:hover { animation-play-state: paused; }
+
+@media (max-width: 700px) {
+  .hero-video { transform: scale(1.04); }
+  .hero-aside { animation: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .hero-kicker,
+  html.js .hero h1,
+  html.js .hero-lede,
+  html.js .hero-actions,
+  html.js .hero-aside,
+  html.js .hero-foot,
+  html.js .hero h1 span { animation: none !important; }
+  html.js .hero h1 span { background-size: 100% 2px; }
+  .hero-video,
+  .brand img.brand-mark,
+  .button::after,
+  .nav-cta::after,
+  .steps-list::before,
+  .local-play { transition: none !important; animation: none !important; }
+  .hero-video { transform: none; }
+  html.scroll-reveal-ready .reveal-item,
+  html.scroll-reveal-ready .reveal-item.is-visible { opacity: 1; transform: none; filter: none; transition: none; }
+}
