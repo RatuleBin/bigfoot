@@ -165,7 +165,7 @@
       if (!frame) return;
       event.preventDefault();
 
-      const title = playLink.dataset.youtubeTitle || frame.dataset.youtubeTitle || "Bigfoot BDS video";
+      const title = playLink.dataset.youtubeTitle || frame.dataset.youtubeTitle || "Bigfootbds video";
       const iframe = document.createElement("iframe");
       iframe.className = "youtube-embed";
       iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&playsinline=1`;
@@ -189,7 +189,7 @@
       event.preventDefault();
       if (!form.reportValidity()) return;
       const recipient = "steve@bigfootbds.com";
-      const subject = encodeURIComponent(form.dataset.subject || "Message from Bigfoot BDS website");
+      const subject = encodeURIComponent(form.dataset.subject || "Contact message from Bigfootbds website");
       const body = [...new FormData(form)]
         .map(([label, value]) => `${label}: ${String(value).trim()}`)
         .join("\n");
@@ -201,7 +201,7 @@
   // Nothing is hidden unless the observer is available and motion is allowed.
   if (!reduceMotion.matches && "IntersectionObserver" in window) {
     const revealGroups = [
-      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .local-film, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .partner-form-panel, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
+      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .local-film, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
       [".service-row, .steps-list li, .video-card, .faq-item", 90],
     ];
     const revealNodes = new Map();
