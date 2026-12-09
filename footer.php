@@ -16,8 +16,11 @@
           <a href="#top">Home</a>
           <a href="#services">Business Services</a>
           <a href="#experience">Our Experience</a>
+          <a href="#how-we-work">How We Work</a>
           <a href="#indigenous">Indigenous Partnerships</a>
           <a href="#partner-with-bigfoot">Partner With Bigfoot</a>
+          <a href="#videos">Videos</a>
+          <a href="#faq">FAQs</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>

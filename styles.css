@@ -1466,3 +1466,15 @@ html.scroll-reveal-ready .video-card.is-visible:hover { transform: translate3d(0
 @media (max-width: 420px) {
   .region-locations { grid-template-columns: 1fr; gap: 10px; }
 }
+
+/* Page rhythm: tighter section spacing and alternating surfaces keep the long page easy to scan. */
+.section-pad { padding-block: clamp(64px, 7.4vw, 100px); }
+.videos-section { background: var(--paper-light); }
+.faq-section { background: var(--sage); }
+
+@media (max-width: 700px) {
+  .section-pad { padding-block: 54px; }
+}
+@media (max-width: 480px) {
+  .section-pad { padding-block: 48px; }
+}
