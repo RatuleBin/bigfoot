@@ -10,7 +10,7 @@
   <?php endif; ?>
   <meta name="theme-color" content="#204c39">
   <?php if ( is_front_page() ) : ?>
-    <meta name="description" content="Bigfoot BDS works with contractors, Indigenous partners and industrial businesses across Western Canada on market development, partnerships and project opportunities.">
+    <meta name="description" content="Bigfootbds works with contractors, Indigenous partners and industrial businesses across Western Canada on market development, partnerships and project opportunities.">
     <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/fonts/source-sans-3-latin-wght-normal.woff2' ) ); ?>" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/fonts/newsreader-latin-wght-normal.woff2' ) ); ?>" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="<?php echo esc_url( bigfoot_asset( 'assets/media/forest-aerial.jpg' ) ); ?>" as="image" fetchpriority="high">
@@ -34,7 +34,7 @@
   </div>
   <div class="nav-shell">
     <div class="nav-inner">
-      <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Bigfoot BDS home">
+      <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Bigfootbds home">
         <img class="brand-logo" src="<?php echo esc_url( bigfoot_asset( 'assets/bigfoot-logo.png' ) ); ?>" alt="" width="72" height="72">
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">

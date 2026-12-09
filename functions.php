@@ -1,6 +1,6 @@
 <?php
 /**
- * Bigfoot BDS theme setup and front-end behavior.
+ * Bigfootbds theme setup and front-end behavior.
  *
  * @package Bigfoot_BDS
  */
@@ -66,7 +66,7 @@ function bigfoot_customize_register( $wp_customize ) {
 	$wp_customize->add_section(
 		'bigfoot_contact',
 		array(
-			'title'    => __( 'Bigfoot contact details', 'bigfoot-bds' ),
+			'title'    => __( 'Bigfootbds contact details', 'bigfoot-bds' ),
 			'priority' => 35,
 		)
 	);
@@ -83,24 +83,24 @@ function bigfoot_customize_register( $wp_customize ) {
 add_action( 'customize_register', 'bigfoot_customize_register' );
 
 /** Build a return URL for form status messages without trusting a submitted redirect. */
-function bigfoot_form_redirect( $status, $type ) {
+function bigfoot_form_redirect( $status ) {
 	$referer = wp_get_referer();
 	$target  = $referer ? $referer : home_url( '/' );
 	$target  = remove_query_arg( array( 'bigfoot_form', 'form_type' ), $target );
-	$target  = add_query_arg( array( 'bigfoot_form' => $status, 'form_type' => $type ), $target );
-	$target .= ( 'partner' === $type ) ? '#partner-with-bigfoot' : '#contact';
+	$target  = add_query_arg( array( 'bigfoot_form' => $status, 'form_type' => 'contact' ), $target );
+	$target .= '#contact';
 	wp_safe_redirect( $target );
 	exit;
 }
 
-/** Process the partner and contact forms using WordPress' mail transport. */
+/** Process the contact form using WordPress' mail transport. */
 function bigfoot_handle_contact_form() {
 	if ( 'POST' !== strtoupper( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_METHOD'] ?? '' ) ) ) ) {
 		wp_die( esc_html__( 'Invalid form request.', 'bigfoot-bds' ), '', array( 'response' => 405 ) );
 	}
 
 	$type = isset( $_POST['bigfoot_form_type'] ) ? sanitize_key( wp_unslash( $_POST['bigfoot_form_type'] ) ) : '';
-	if ( ! in_array( $type, array( 'partner', 'contact' ), true ) ) {
+	if ( 'contact' !== $type ) {
 		wp_die( esc_html__( 'Invalid form type.', 'bigfoot-bds' ), '', array( 'response' => 400 ) );
 	}
 	$nonce_field = 'bigfoot_' . $type . '_nonce';
@@ -110,20 +110,15 @@ function bigfoot_handle_contact_form() {
 	}
 	// Quietly accept bot submissions into the trap and do not send them.
 	if ( ! empty( $_POST['website_confirm'] ) ) {
-		bigfoot_form_redirect( 'sent', $type );
+		bigfoot_form_redirect( 'sent' );
 	}
 
 	$field_labels = array(
-		'organization' => __( 'Organization', 'bigfoot-bds' ),
-		'contact_name' => __( 'Contact name', 'bigfoot-bds' ),
-		'email'        => __( 'Email', 'bigfoot-bds' ),
-		'offer'        => __( 'What you offer', 'bigfoot-bds' ),
-		'seeking'      => __( 'What you are seeking', 'bigfoot-bds' ),
-		'website'      => __( 'Your website', 'bigfoot-bds' ),
-		'name'         => __( 'Name', 'bigfoot-bds' ),
-		'company'      => __( 'Company', 'bigfoot-bds' ),
-		'phone'        => __( 'Phone', 'bigfoot-bds' ),
-		'project'      => __( 'What are you working on?', 'bigfoot-bds' ),
+		'name'    => __( 'Name', 'bigfoot-bds' ),
+		'company' => __( 'Company', 'bigfoot-bds' ),
+		'email'   => __( 'Email', 'bigfoot-bds' ),
+		'phone'   => __( 'Phone', 'bigfoot-bds' ),
+		'project' => __( 'What are you working on?', 'bigfoot-bds' ),
 	);
 	$fields = array();
 	foreach ( $field_labels as $key => $label ) {
@@ -137,11 +132,9 @@ function bigfoot_handle_contact_form() {
 		if ( 'email' === $key ) {
 			$value = sanitize_email( $value );
 			if ( ! is_email( $value ) ) {
-				bigfoot_form_redirect( 'error', $type );
+				bigfoot_form_redirect( 'error' );
 			}
-		} elseif ( 'website' === $key ) {
-			$value = esc_url_raw( $value );
-		} elseif ( in_array( $key, array( 'project', 'offer', 'seeking' ), true ) ) {
+		} elseif ( 'project' === $key ) {
 			$value = sanitize_textarea_field( $value );
 		} else {
 			$value = sanitize_text_field( $value );
@@ -149,17 +142,17 @@ function bigfoot_handle_contact_form() {
 		$fields[ $key ] = $value;
 	}
 
-	$required = ( 'partner' === $type ) ? array( 'offer', 'seeking' ) : array( 'name', 'company', 'email', 'project' );
+	$required = array( 'name', 'company', 'email', 'project' );
 	foreach ( $required as $required_field ) {
 		if ( empty( $fields[ $required_field ] ) ) {
-			bigfoot_form_redirect( 'error', $type );
+			bigfoot_form_redirect( 'error' );
 		}
 	}
 	$recipient = bigfoot_email();
 	if ( ! is_email( $recipient ) ) {
 		$recipient = sanitize_email( get_option( 'admin_email' ) );
 	}
-	$subject = ( 'partner' === $type ) ? __( 'Partner inquiry from Bigfoot BDS website', 'bigfoot-bds' ) : __( 'Website review request from Bigfoot BDS website', 'bigfoot-bds' );
+	$subject = __( 'Contact message from Bigfootbds website', 'bigfoot-bds' );
 	$body    = array();
 	foreach ( $fields as $key => $value ) {
 		$body[] = $field_labels[ $key ] . ': ' . $value;
@@ -169,9 +162,9 @@ function bigfoot_handle_contact_form() {
 		$headers[] = 'Reply-To: ' . $fields['email'];
 	}
 	if ( ! wp_mail( $recipient, $subject, implode( "\n\n", $body ), $headers ) ) {
-		bigfoot_form_redirect( 'error', $type );
+		bigfoot_form_redirect( 'error' );
 	}
-	bigfoot_form_redirect( 'sent', $type );
+	bigfoot_form_redirect( 'sent' );
 }
 add_action( 'admin_post_nopriv_bigfoot_contact', 'bigfoot_handle_contact_form' );
 add_action( 'admin_post_bigfoot_contact', 'bigfoot_handle_contact_form' );

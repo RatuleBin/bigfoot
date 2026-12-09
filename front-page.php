@@ -1,5 +1,5 @@
 <?php
-/** Front page template for Bigfoot BDS. */
+/** Front page template for Bigfootbds. */
 get_header();
 ?>
   <main id="main">
@@ -18,15 +18,6 @@ get_header();
             <a class="hero-call" href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Or call <?php echo esc_html( bigfoot_phone() ); ?></a>
           </div>
         </div>
-        <aside class="hero-aside" aria-label="Meet the Bigfoot BDS team">
-          <p class="hero-aside-eyebrow"><span aria-hidden="true"></span>The people behind the work</p>
-          <p class="hero-aside-title">Real conversations. <em>Real relationships.</em></p>
-          <ul>
-            <li><span>SW</span><strong>Steven Williams</strong><small>Founder · Hope, BC</small></li>
-            <li><span>LE</span><strong>Leanne Enns</strong><small>Prince Rupert, BC</small></li>
-          </ul>
-          <p class="hero-aside-note">A small team, close to the work.</p>
-        </aside>
         <div class="hero-foot">
           <p><span class="small-rule" aria-hidden="true"></span>Hope, BC <span class="foot-divider">/</span> Serving Western Canada</p>
           <p class="hero-media-note">Illustrative landscape footage · Mixkit Free License</p>
@@ -40,7 +31,7 @@ get_header();
       <a class="hero-scroll" href="#sectors"><span>Scroll to explore</span><i aria-hidden="true"></i></a>
     </section>
 
-    <section class="sector-strip" id="sectors" aria-label="Sectors Bigfoot BDS works in">
+    <section class="sector-strip" id="sectors" aria-label="Sectors Bigfootbds works in">
       <p class="sr-only">Sectors: energy, mining, infrastructure, construction, and industrial services.</p>
       <div class="sector-label">Sectors</div>
       <div class="ticker-window" aria-hidden="true">
@@ -60,7 +51,7 @@ get_header();
         </div>
         <div class="intro-detail">
           <p class="intro-lede">Most of our clients are busy running operations. We handle the market work: finding the opportunities, making the introductions, and building the pipeline.</p>
-          <p>Bigfoot BDS serves contractors, Indigenous partners, and industrial businesses throughout Western Canada, drawing on established regional experience and relationships.</p>
+          <p>Bigfootbds serves contractors, Indigenous partners, and industrial businesses throughout Western Canada, drawing on established regional experience and relationships.</p>
           <ul class="capability-list">
             <li>Strategic business development and market entry</li>
             <li>Indigenous partnerships and joint venture development</li>
@@ -131,7 +122,7 @@ get_header();
         <div class="quote-copy">
           <p class="eyebrow eyebrow-light">A note from Bigfoot</p>
           <h2 id="quote-title">“Great companies don’t always have a sales problem. Sometimes they have an <em>access problem.</em>”</h2>
-          <p class="quote-source">Steven Williams · Bigfoot BDS</p>
+          <p class="quote-source">Steven Williams · Bigfootbds</p>
           <a class="quote-link" href="https://www.youtube.com/watch?v=It437ed47M0" target="_blank" rel="noopener noreferrer">Hear the full conversation <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <figure class="local-film" data-local-media>
@@ -139,12 +130,12 @@ get_header();
             <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.jpg') ); ?>" aria-describedby="story-video-caption">
               <source src="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.mp4') ); ?>" type="video/mp4">
             </video>
-            <button class="local-play" type="button" data-local-play aria-label="Play the Bigfoot BDS animated story">
+            <button class="local-play" type="button" data-local-play aria-label="Play the Bigfootbds story film">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
             </button>
-            <span class="film-stamp">A 12-second original motion story</span>
+            <span class="film-stamp">Illustrative landscape footage · a Bigfootbds story</span>
           </div>
-          <figcaption id="story-video-caption">Listen first. Find the right fit. Make the introduction. Stay with the work.</figcaption>
+          <figcaption id="story-video-caption">Good work grows from the right conversation, a practical fit, and relationships that continue.</figcaption>
         </figure>
       </div>
     </section>
@@ -153,7 +144,7 @@ get_header();
       <div class="container experience-grid">
         <div class="experience-copy">
           <p class="eyebrow">Our experience</p>
-          <h2 id="experience-title">About Bigfoot BDS</h2>
+          <h2 id="experience-title">About Bigfootbds</h2>
           <p>We are a business development team based in Hope, British Columbia. We work with contractors, Indigenous partners, and industrial businesses across Western Canada.</p>
           <p>In 2026, we moved our base to Hope after a decade in Prince Rupert and Kitimat. Those years built relationships we still rely on.</p>
           <p class="credibility"><strong>How we work:</strong> credibility over size. We would rather introduce you to five right people than fifty wrong ones, and we will tell you when a pursuit is not worth your money.</p>
@@ -162,8 +153,8 @@ get_header();
         <div class="experience-media">
           <div class="region-card">
             <div class="region-card-heading">
-              <p class="eyebrow">The people behind the work</p>
-              <span>Western Canada</span>
+              <p class="eyebrow">Regional experience</p>
+              <span>British Columbia</span>
             </div>
             <svg class="region-route" viewBox="0 0 620 250" aria-hidden="true">
               <path class="region-contour" d="M26 170c64-87 128 25 188-31s101-113 167-61 103 43 213-38M21 204c61-82 128 22 187-25s104-100 169-48 102 39 222-35"/>
@@ -172,17 +163,11 @@ get_header();
               <circle class="region-point region-point-hope" cx="106" cy="164" r="10"/>
               <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
             </svg>
-            <div class="region-people">
-              <div class="region-person">
-                <span class="region-avatar" aria-hidden="true">SW</span>
-                <div><strong>Steven Williams</strong><span>Founder · Hope, BC</span></div>
-              </div>
-              <div class="region-person">
-                <span class="region-avatar region-avatar-leaf" aria-hidden="true">LE</span>
-                <div><strong>Leanne Enns</strong><span>Prince Rupert, BC</span></div>
-              </div>
+            <div class="region-locations">
+              <span><strong>Hope</strong><small>Head office</small></span>
+              <span><strong>Prince Rupert + Kitimat</strong><small>Northwest experience</small></span>
             </div>
-            <p class="region-card-note">A decade in the Northwest built the relationships this business runs on. Leanne is still on the ground in Prince Rupert.</p>
+            <p class="region-card-note">A decade in Prince Rupert and Kitimat built relationships that continue to shape our work across Western Canada.</p>
           </div>
         </div>
       </div>
@@ -206,26 +191,30 @@ get_header();
     <section class="indigenous-section section-pad" id="indigenous" aria-labelledby="indigenous-title">
       <div class="container indigenous-grid">
         <div class="indigenous-copy">
-          <p class="eyebrow">Indigenous partnerships</p>
-          <h2 id="indigenous-title">Strong projects in Western Canada are built on strong partnerships.</h2>
-          <p class="indigenous-lede">Bigfoot BDS helps Indigenous Nations, their development corporations, and industry partners build working relationships that hold up over the life of a project, not just the signing day.</p>
-          <p>Our team includes Leanne Enns, based in Prince Rupert, with deep roots in the Northwest. Bigfoot is headquartered in Hope, BC and works throughout Western Canada.</p>
+          <p class="eyebrow">Indigenous partnerships · Western Canada</p>
+          <h2 id="indigenous-title">Strong partnerships start by listening—and keep showing up.</h2>
+          <p class="indigenous-lede">Bigfootbds works with Indigenous Nations, their development corporations, and industry partners to build lasting relationships and support Nation-led opportunities.</p>
+          <p>With experience across Hope, Prince Rupert, and Kitimat, we work throughout Western Canada and stay focused on the priorities and capabilities each partnership brings.</p>
+          <p class="indigenous-place-line">Hope, BC <span aria-hidden="true">/</span> Prince Rupert + Kitimat <span aria-hidden="true">/</span> Western Canada</p>
           <a class="button button-dark" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call</a>
         </div>
         <div class="indigenous-detail">
-          <p class="eyebrow">What we do</p>
+          <div class="indigenous-detail-heading">
+            <p class="eyebrow">Ways we work together</p>
+            <span>Nation-led · Relationship-first</span>
+          </div>
           <ul class="indigenous-list">
             <li>Partnership and joint venture development between Nations and contractors</li>
-            <li>Opportunity matching: bringing the right industrial partners to Nation-led projects</li>
+            <li>Opportunity matching that supports Nation-led projects</li>
             <li>Support for Nation-owned businesses entering industrial supply chains</li>
             <li>Long-term relationship development, built on showing up and listening first</li>
           </ul>
           <div class="partnership-video">
             <div class="partnership-thumb" data-youtube-frame data-youtube-id="pahDFShA_jk" data-youtube-title="AF Echo Bay: Local Capability, Shared Opportunity">
-              <img src="<?php echo esc_url( bigfoot_asset('assets/videos/pahDFShA_jk.jpg') ); ?>" alt="" loading="lazy">
+              <img src="assets/videos/pahDFShA_jk.jpg" alt="" loading="lazy">
               <a class="thumb-play" href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer" data-youtube-play data-youtube-id="pahDFShA_jk" data-youtube-title="AF Echo Bay: Local Capability, Shared Opportunity" aria-label="Play video: AF Echo Bay: Local Capability, Shared Opportunity"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg></a>
             </div>
-            <span class="partnership-caption"><strong>A partnership in action</strong><small>AF Echo Bay: Local Capability, Shared Opportunity · 1:21</small><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">Watch the Bigfoot video</a></span>
+            <span class="partnership-caption"><strong>A partnership in action</strong><small>AF Echo Bay: Local Capability, Shared Opportunity · 1:21</small><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">Watch the Bigfootbds video</a></span>
           </div>
         </div>
       </div>
@@ -250,62 +239,33 @@ get_header();
             </ul>
             <div class="partner-contact-line">
               <a href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Call <?php echo esc_html( bigfoot_phone() ); ?></a>
-              <a href="https://www.linkedin.com/in/steven-williams-9ba51076" target="_blank" rel="noopener noreferrer">Connect with Steven Williams on LinkedIn</a>
+              <a href="mailto:<?php echo esc_attr( bigfoot_email() ); ?>">Email Bigfootbds</a>
+              <a href="https://www.linkedin.com/in/steven-williams-9ba51076" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
             </div>
           </div>
         </div>
 
-        <div class="partner-form-panel">
-          <div class="form-intro">
-            <p class="eyebrow">Partner intake form</p>
-            <h3>Tell us what you offer—and what you are looking for.</h3>
-            <p>Partner inquiries are a separate category from client inquiries. Our team will review every inquiry.</p>
-            <a class="text-link" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Prefer to talk? Book an introductory call <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-          <form class="partner-form mail-form" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" >
-            <input type="hidden" name="action" value="bigfoot_contact">
-            <input type="hidden" name="bigfoot_form_type" value="partner">
-            <?php wp_nonce_field( 'bigfoot_contact_partner', 'bigfoot_partner_nonce', false ); ?>
-            <label class="form-trap" aria-hidden="true">Leave this field empty<input type="text" name="website_confirm" tabindex="-1" autocomplete="off"></label>
-            <?php if ( isset( $_GET['bigfoot_form'] ) && in_array( sanitize_key( wp_unslash( $_GET['bigfoot_form'] ) ), array( 'sent', 'error' ), true ) && isset( $_GET['form_type'] ) && 'partner' === sanitize_key( wp_unslash( $_GET['form_type'] ) ) ) : ?>
-              <?php if ( 'sent' === sanitize_key( wp_unslash( $_GET['bigfoot_form'] ) ) ) : ?>
-              <p class="form-success" role="status">Thanks — your message has been sent. We’ll be in touch soon.</p>
-            <?php else : ?>
-              <p class="form-error" role="alert">We couldn’t send your message. Please check the required fields and try again.</p>
-            <?php endif; ?>
-            <?php endif; ?>
-            <label class="form-field"><span>Organization</span><input type="text" name="organization" autocomplete="organization"></label>
-            <label class="form-field"><span>Contact name</span><input type="text" name="contact_name" autocomplete="name"></label>
-            <label class="form-field"><span>Email</span><input type="email" name="email" autocomplete="email"></label>
-            <label class="form-field form-field-wide"><span>What you offer <b>*</b></span><textarea name="offer" rows="3" required></textarea></label>
-            <label class="form-field form-field-wide"><span>What you are seeking <b>*</b></span><textarea name="seeking" rows="3" required></textarea></label>
-            <label class="form-field form-field-wide"><span>Your website (optional)</span><input type="url" name="website" autocomplete="url"></label>
-            <div class="form-submit-row">
-              <button class="button button-dark" type="submit">Send Message</button>
-              <p class="form-note">Your information is sent securely to the Bigfoot BDS team.</p>
-            </div>
-          </form>
-        </div>
+
       </div>
     </section>
 
     <section class="videos-section section-pad" id="videos" aria-labelledby="videos-title">
       <div class="container">
         <div class="section-heading videos-heading">
-          <div><p class="eyebrow">From the Bigfoot BDS channel</p><h2 id="videos-title">Ideas, people, and<br><span>work in motion.</span></h2></div>
+          <div><p class="eyebrow">From the Bigfootbds channel</p><h2 id="videos-title">Ideas, people, and<br><span>work in motion.</span></h2></div>
           <div class="heading-aside"><p>Want to stay in the loop? Subscribe to Bigfoot on YouTube for new videos, industry insights and opportunities across Western Canada.</p><a class="text-link" href="https://www.youtube.com/@BigfootBDS" target="_blank" rel="noopener noreferrer">Subscribe to Bigfoot on YouTube <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
         </div>
         <article class="featured-video">
-          <div class="youtube-frame-wrap featured-poster" data-youtube-frame data-youtube-id="It437ed47M0" data-youtube-title="What Does Bigfoot Business Development Strategies Actually Do?">
+          <div class="youtube-frame-wrap featured-poster" data-youtube-frame data-youtube-id="It437ed47M0" data-youtube-title="What Does Bigfootbds Actually Do?">
             <img src="<?php echo esc_url( bigfoot_asset('assets/videos/It437ed47M0.jpg') ); ?>" alt="" loading="lazy">
-            <a class="youtube-play" href="https://www.youtube.com/watch?v=It437ed47M0" target="_blank" rel="noopener noreferrer" data-youtube-play data-youtube-id="It437ed47M0" data-youtube-title="What Does Bigfoot Business Development Strategies Actually Do?" aria-label="Play video: What Does Bigfoot Business Development Strategies Actually Do?">
+            <a class="youtube-play" href="https://www.youtube.com/watch?v=It437ed47M0" target="_blank" rel="noopener noreferrer" data-youtube-play data-youtube-id="It437ed47M0" data-youtube-title="What Does Bigfootbds Actually Do?" aria-label="Play video: What Does Bigfootbds Actually Do?">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
             </a>
             <span class="youtube-duration">01:08</span>
           </div>
           <div class="featured-video-copy">
             <p class="eyebrow">Featured video · 01:08</p>
-            <h3>What does Bigfoot BDS actually do?</h3>
+            <h3>What does Bigfootbds actually do?</h3>
             <p>“Great companies don’t always have a sales problem. Sometimes they have an access problem.” Bigfoot helps contractors, manufacturers and service companies identify opportunities, build relationships, navigate procurement systems and position themselves before tenders get crowded.</p>
             <a class="text-link" href="https://www.youtube.com/watch?v=It437ed47M0" target="_blank" rel="noopener noreferrer">Watch on YouTube <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
@@ -321,7 +281,7 @@ get_header();
     <span class="youtube-duration">1:04</span>
   </div>
   <div class="video-card-copy">
-    <span class="video-card-category">Business development · Bigfoot BDS</span>
+    <span class="video-card-category">Business development · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=OWs-ZmuUCDw" target="_blank" rel="noopener noreferrer">Why Good Companies Keep Missing Great Opportunities</a></h4>
     <p>Winning work often starts before the tender: find the right project, meet decision-makers and get positioned early.</p>
     <div class="video-card-meta"><span>1:04</span><a href="https://www.youtube.com/watch?v=OWs-ZmuUCDw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
@@ -336,7 +296,7 @@ get_header();
     <span class="youtube-duration">1:00</span>
   </div>
   <div class="video-card-copy">
-    <span class="video-card-category">Partnerships · Bigfoot BDS</span>
+    <span class="video-card-category">Partnerships · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer">Partner With Bigfoot</a></h4>
     <p>A short introduction to referrals, teaming and joint ventures between organizations with the right fit.</p>
     <div class="video-card-meta"><span>1:00</span><a href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
@@ -351,7 +311,7 @@ get_header();
     <span class="youtube-duration">1:21</span>
   </div>
   <div class="video-card-copy">
-    <span class="video-card-category">Project story · Bigfoot BDS</span>
+    <span class="video-card-category">Project story · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">AF Echo Bay: Local Capability, Shared Opportunity</a></h4>
     <p>A partnership construction company from Gingolx, Nisga’a Territory, presented through its local capability and shared opportunity.</p>
     <div class="video-card-meta"><span>1:21</span><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
@@ -430,7 +390,7 @@ get_header();
     <span class="youtube-duration">1:27</span>
   </div>
   <div class="video-card-copy">
-    <span class="video-card-category">Company introduction · Bigfoot BDS</span>
+    <span class="video-card-category">Company introduction · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=4raZMKiTkEA" target="_blank" rel="noopener noreferrer">The Power of Connection</a></h4>
     <p>A short introduction to Bigfoot’s work across infrastructure, construction, energy, Indigenous partnerships and emerging technologies.</p>
     <div class="video-card-meta"><span>1:27</span><a href="https://www.youtube.com/watch?v=4raZMKiTkEA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
@@ -445,7 +405,7 @@ get_header();
     <span class="youtube-duration">1:03</span>
   </div>
   <div class="video-card-copy">
-    <span class="video-card-category">Company introduction · Bigfoot BDS</span>
+    <span class="video-card-category">Company introduction · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=dOLFpUw2Bk0" target="_blank" rel="noopener noreferrer">Connecting People &amp; Opportunities</a></h4>
     <p>Bigfoot’s introduction to its work connecting businesses, Indigenous partners and opportunities across Western Canada.</p>
     <div class="video-card-meta"><span>1:03</span><a href="https://www.youtube.com/watch?v=dOLFpUw2Bk0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
@@ -515,15 +475,15 @@ get_header();
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary><span>Where is Bigfoot BDS based?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Bigfoot Business Development Strategies is headquartered in Hope, British Columbia, with team presence in Prince Rupert, BC, serving clients throughout Western Canada.</p></div>
+            <summary><span>Where is Bigfootbds based?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Bigfootbds is headquartered in Hope, British Columbia, with team presence in Prince Rupert, BC, serving clients throughout Western Canada.</p></div>
           </details>
           <details class="faq-item">
-            <summary><span>What does Bigfoot BDS do?</span><span class="faq-plus" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Bigfoot BDS provides business development services for contractors, Indigenous partners, and industrial businesses: market entry, partnership and joint venture development, opportunity identification, contractor introductions, project management, safety, QA/QC and estimating support for smaller companies, and sales strategy and market research.</p></div>
+            <summary><span>What does Bigfootbds do?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Bigfootbds provides business development services for contractors, Indigenous partners, and industrial businesses: market entry, partnership and joint venture development, opportunity identification, contractor introductions, project management, safety, QA/QC and estimating support for smaller companies, and sales strategy and market research.</p></div>
           </details>
           <details class="faq-item">
-            <summary><span>Which sectors does Bigfoot BDS work in?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <summary><span>Which sectors does Bigfootbds work in?</span><span class="faq-plus" aria-hidden="true"></span></summary>
             <div class="faq-answer"><p>Energy, mining, infrastructure, construction, and industrial services.</p></div>
           </details>
           <details class="faq-item">
@@ -538,10 +498,10 @@ get_header();
       <div class="container">
         <div class="contact-top">
           <div class="contact-message">
-            <p class="eyebrow eyebrow-light">Contact Bigfoot BDS</p>
+            <p class="eyebrow eyebrow-light">Contact Bigfootbds</p>
             <h2 id="contact-title">Let’s talk about the work ahead.</h2>
             <p>Headquartered in Hope, British Columbia. Serving Western Canada.</p>
-            <p>Send us your website and we will send you a quick look at what we see available for your business. Free, no strings.</p>
+            <p>Tell us about a project, a market you want to enter, or the kind of partnership you have in mind.</p>
             <div class="contact-actions">
               <a class="button button-gold" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call</a>
               <a class="contact-phone" href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Or call <?php echo esc_html( bigfoot_phone() ); ?></a>
@@ -557,9 +517,9 @@ get_header();
         </div>
         <div class="contact-form-wrap">
           <div class="contact-form-intro">
-            <p class="eyebrow">Free website review</p>
+            <p class="eyebrow">Send a message</p>
             <h3>Tell us what you are working on.</h3>
-            <p>Send us your website and we will share a quick look at what we see available for your business. Free, no strings.</p>
+            <p>A few details will help us understand where we can be useful. We will be in touch directly.</p>
           </div>
           <form class="contact-form mail-form" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" >
             <input type="hidden" name="action" value="bigfoot_contact">
@@ -577,11 +537,10 @@ get_header();
             <label class="form-field"><span>Company <b>*</b></span><input type="text" name="company" autocomplete="organization" required></label>
             <label class="form-field"><span>Email <b>*</b></span><input type="email" name="email" autocomplete="email" required></label>
             <label class="form-field"><span>Phone (optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
-            <label class="form-field form-field-wide"><span>Your website (optional)</span><input type="url" name="website" autocomplete="url"></label>
             <label class="form-field form-field-wide"><span>What are you working on? <b>*</b></span><textarea name="project" rows="3" required></textarea></label>
             <div class="form-submit-row">
               <button class="button button-gold" type="submit">Send Message</button>
-              <p class="form-note">Your information is sent securely to the Bigfoot BDS team.</p>
+              <p class="form-note">Your information is sent securely to the Bigfootbds team.</p>
             </div>
           </form>
         </div>
