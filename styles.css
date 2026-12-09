@@ -1377,8 +1377,8 @@ h2 { font-family: var(--display); font-optical-sizing: auto; }
   to { opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); }
 }
 @keyframes hero-mark-in {
-  0% { opacity: 0; transform: translate3d(22px, 0, 0) rotate(1deg); }
-  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0); }
+  0% { opacity: 0; transform: translate3d(22px, -38%, 0) rotate(1deg); }
+  100% { opacity: 1; transform: translate3d(0, -38%, 0) rotate(0); }
 }
 @keyframes accent-draw {
   to { background-size: 100% 3px; }
