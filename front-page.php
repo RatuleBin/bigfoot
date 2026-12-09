@@ -136,7 +136,7 @@ get_header();
         </div>
         <figure class="local-film" data-local-media>
           <div class="local-film-frame">
-            <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.jpg') ); ?>" aria-label="Original animated story about how Bigfoot BDS listens, finds a fit, makes introductions, and supports the work">
+            <video class="local-video" muted playsinline preload="none" poster="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.jpg') ); ?>" aria-describedby="story-video-caption">
               <source src="<?php echo esc_url( bigfoot_asset('assets/media/bigfoot-human-story.mp4') ); ?>" type="video/mp4">
             </video>
             <button class="local-play" type="button" data-local-play aria-label="Play the Bigfoot BDS animated story">
@@ -144,7 +144,7 @@ get_header();
             </button>
             <span class="film-stamp">A 12-second original motion story</span>
           </div>
-          <figcaption>Listen first. Find the right fit. Make the introduction. Stay with the work.</figcaption>
+          <figcaption id="story-video-caption">Listen first. Find the right fit. Make the introduction. Stay with the work.</figcaption>
         </figure>
       </div>
     </section>
