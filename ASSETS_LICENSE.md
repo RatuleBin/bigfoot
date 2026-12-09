@@ -12,7 +12,8 @@ The earlier illustrative worksite stock clips were removed from the refreshed pa
 ## Bigfoot identity and channel thumbnails
 
 - `assets/bigfoot-original-logo.png` and `assets/bigfoot-logo-web.png` are the source and web-sized logo artwork from Bigfoot BDS's public site. They remain in the repository as source files.
-- `assets/bigfoot-mark.svg` is the new text-free forest-and-footprint mark used in the header and footer so the wordmark is not duplicated beside the logo.
+- `assets/bigfoot-mark.svg` is a text-free forest-and-footprint mark retained as a lightweight brand asset.
+- `assets/bigfoot-logo.png` was supplied by the site owner and is used as the header/footer logo and browser icon. It is included unchanged.
 - `assets/videos/*.jpg` are locally cached thumbnails for the matching videos on the [Bigfoot BDS YouTube channel](https://www.youtube.com/@BigfootBDS). Each poster links to, and on click may embed, its corresponding channel video. Keep the link/attribution to the original video if reusing these thumbnails.
 
 ## Typefaces

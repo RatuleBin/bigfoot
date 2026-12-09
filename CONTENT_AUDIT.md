@@ -37,4 +37,4 @@ The redesign includes 12 researched full-video links and 14 recent Shorts, with 
 - All intake fields and required/optional states have been retained from the current pages.
 - The hero retains a licensed, clearly illustrative forest aerial. The worksite stock clips have been removed; an original 12-second motion graphic now tells the Bigfoot BDS process without pretending to show clients or team members.
 - The static prototype forms open an email draft and do not store visitor data. The WordPress theme forms submit through `wp_mail()` after server-side validation.
-- The palette uses sampled current-logo greens `#204C39`, `#295F48`, `#859F3D` and gold `#F7DC78`. No pictographic emoji or decorative Unicode arrows are used.
+- The palette follows the supplied Bigfoot BDS logo: forest greens `#204C39` and `#295F48`, leaf green `#859F3D`, and gold `#F6DA76`. The exact gold is used for key accents. No pictographic emoji or decorative Unicode arrows are used.

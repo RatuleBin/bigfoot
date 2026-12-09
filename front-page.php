@@ -149,6 +149,60 @@ get_header();
       </div>
     </section>
 
+    <section class="experience-section section-pad" id="experience" aria-labelledby="experience-title">
+      <div class="container experience-grid">
+        <div class="experience-copy">
+          <p class="eyebrow">Our experience</p>
+          <h2 id="experience-title">About Bigfoot BDS</h2>
+          <p>We are a business development team based in Hope, British Columbia. We work with contractors, Indigenous partners, and industrial businesses across Western Canada.</p>
+          <p>In 2026, we moved our base to Hope after a decade in Prince Rupert and Kitimat. Those years built relationships we still rely on.</p>
+          <p class="credibility"><strong>How we work:</strong> credibility over size. We would rather introduce you to five right people than fifty wrong ones, and we will tell you when a pursuit is not worth your money.</p>
+          <a class="text-link" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="experience-media">
+          <div class="region-card">
+            <div class="region-card-heading">
+              <p class="eyebrow">The people behind the work</p>
+              <span>Western Canada</span>
+            </div>
+            <svg class="region-route" viewBox="0 0 620 250" aria-hidden="true">
+              <path class="region-contour" d="M26 170c64-87 128 25 188-31s101-113 167-61 103 43 213-38M21 204c61-82 128 22 187-25s104-100 169-48 102 39 222-35"/>
+              <path class="region-route-base" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
+              <path class="region-route-line" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
+              <circle class="region-point region-point-hope" cx="106" cy="164" r="10"/>
+              <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
+            </svg>
+            <div class="region-people">
+              <div class="region-person">
+                <span class="region-avatar" aria-hidden="true">SW</span>
+                <div><strong>Steven Williams</strong><span>Founder · Hope, BC</span></div>
+              </div>
+              <div class="region-person">
+                <span class="region-avatar region-avatar-leaf" aria-hidden="true">LE</span>
+                <div><strong>Leanne Enns</strong><span>Prince Rupert, BC</span></div>
+              </div>
+            </div>
+            <p class="region-card-note">A decade in the Northwest built the relationships this business runs on. Leanne is still on the ground in Prince Rupert.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section section-pad" id="how-we-work" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-heading steps-heading">
+          <div><p class="eyebrow">How we work</p><h2 id="steps-title">Start with a conversation.<br><span>Build from there.</span></h2></div>
+          <p>We will talk through your market, your capacity, and where the real opportunities are, and tell you honestly whether we can help.</p>
+        </div>
+        <ol class="steps-list">
+          <li><span class="step-no">01</span><h3>Talk through the work</h3><p>Start with your market, your capacity, and what the next stage of growth looks like.</p></li>
+          <li><span class="step-no">02</span><h3>Find the right fit</h3><p>Identify projects and buyers that match what you do, where you work, and what you can deliver.</p></li>
+          <li><span class="step-no">03</span><h3>Make the introductions</h3><p>Build relationships with owners, primes, and procurement teams before the room gets crowded.</p></li>
+          <li><span class="step-no">04</span><h3>Keep the work moving</h3><p>Support the pursuit and the relationships as the opportunity develops.</p></li>
+        </ol>
+      </div>
+    </section>
+
     <section class="indigenous-section section-pad" id="indigenous" aria-labelledby="indigenous-title">
       <div class="container indigenous-grid">
         <div class="indigenous-copy">
@@ -232,60 +286,6 @@ get_header();
             </div>
           </form>
         </div>
-      </div>
-    </section>
-
-    <section class="experience-section section-pad" id="experience" aria-labelledby="experience-title">
-      <div class="container experience-grid">
-        <div class="experience-copy">
-          <p class="eyebrow">Our experience</p>
-          <h2 id="experience-title">About Bigfoot BDS</h2>
-          <p>We are a business development team based in Hope, British Columbia. We work with contractors, Indigenous partners, and industrial businesses across Western Canada.</p>
-          <p>In 2026, we moved our base to Hope after a decade in Prince Rupert and Kitimat. Those years built relationships we still rely on.</p>
-          <p class="credibility"><strong>How we work:</strong> credibility over size. We would rather introduce you to five right people than fifty wrong ones, and we will tell you when a pursuit is not worth your money.</p>
-          <a class="text-link" href="<?php echo esc_url( bigfoot_booking_url() ); ?>" target="_blank" rel="noopener noreferrer">Book an introductory call <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-        <div class="experience-media">
-          <div class="region-card">
-            <div class="region-card-heading">
-              <p class="eyebrow">The people behind the work</p>
-              <span>Western Canada</span>
-            </div>
-            <svg class="region-route" viewBox="0 0 620 250" aria-hidden="true">
-              <path class="region-contour" d="M26 170c64-87 128 25 188-31s101-113 167-61 103 43 213-38M21 204c61-82 128 22 187-25s104-100 169-48 102 39 222-35"/>
-              <path class="region-route-base" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
-              <path class="region-route-line" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
-              <circle class="region-point region-point-hope" cx="106" cy="164" r="10"/>
-              <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
-            </svg>
-            <div class="region-people">
-              <div class="region-person">
-                <span class="region-avatar" aria-hidden="true">SW</span>
-                <div><strong>Steven Williams</strong><span>Founder · Hope, BC</span></div>
-              </div>
-              <div class="region-person">
-                <span class="region-avatar region-avatar-leaf" aria-hidden="true">LE</span>
-                <div><strong>Leanne Enns</strong><span>Prince Rupert, BC</span></div>
-              </div>
-            </div>
-            <p class="region-card-note">A decade in the Northwest built the relationships this business runs on. Leanne is still on the ground in Prince Rupert.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="steps-section section-pad" id="how-we-work" aria-labelledby="steps-title">
-      <div class="container">
-        <div class="section-heading steps-heading">
-          <div><p class="eyebrow">How we work</p><h2 id="steps-title">Start with a conversation.<br><span>Build from there.</span></h2></div>
-          <p>We will talk through your market, your capacity, and where the real opportunities are, and tell you honestly whether we can help.</p>
-        </div>
-        <ol class="steps-list">
-          <li><span class="step-no">01</span><h3>Talk through the work</h3><p>Start with your market, your capacity, and what the next stage of growth looks like.</p></li>
-          <li><span class="step-no">02</span><h3>Find the right fit</h3><p>Identify projects and buyers that match what you do, where you work, and what you can deliver.</p></li>
-          <li><span class="step-no">03</span><h3>Make the introductions</h3><p>Build relationships with owners, primes, and procurement teams before the room gets crowded.</p></li>
-          <li><span class="step-no">04</span><h3>Keep the work moving</h3><p>Support the pursuit and the relationships as the opportunity develops.</p></li>
-        </ol>
       </div>
     </section>
 
