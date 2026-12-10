@@ -1449,11 +1449,12 @@ html.scroll-reveal-ready .video-card.is-visible:hover { transform: translate3d(0
 
 .region-locations {
   display: grid;
-  grid-template-columns: .75fr 1.25fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
   margin-top: -2px;
 }
 .region-locations > span { display: grid; gap: 4px; }
+.region-locations > span + span { padding-left: 12px; border-left: 1px solid rgba(32,76,57,.14); }
 .region-locations strong { color: var(--forest); font-size: 14px; font-weight: 700; line-height: 1.25; }
 .region-locations small { color: var(--muted); font-size: 10px; line-height: 1.4; }
 
@@ -1461,10 +1462,11 @@ html.scroll-reveal-ready .video-card.is-visible:hover { transform: translate3d(0
   .indigenous-grid { grid-template-columns: 1fr; gap: 30px; }
   .indigenous-detail { padding: 24px 20px; }
   .indigenous-place-line { margin-block: 20px 15px; }
-  .region-locations { grid-template-columns: 1fr 1.2fr; }
+  .region-locations { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 420px) {
+@media (max-width: 480px) {
   .region-locations { grid-template-columns: 1fr; gap: 10px; }
+  .region-locations > span + span { padding: 10px 0 0; border-top: 1px solid rgba(32,76,57,.14); border-left: 0; }
 }
 
 /* Page rhythm: tighter section spacing and alternating surfaces keep the long page easy to scan. */

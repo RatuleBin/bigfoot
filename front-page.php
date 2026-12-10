@@ -164,10 +164,11 @@ get_header();
               <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
             </svg>
             <div class="region-locations">
-              <span><strong>Hope</strong><small>Head office</small></span>
-              <span><strong>Prince Rupert + Kitimat</strong><small>Northwest experience</small></span>
+              <span><strong>Hope</strong><small>Head office · 2026</small></span>
+              <span><strong>Prince Rupert</strong><small>Northwest presence</small></span>
+              <span><strong>Kitimat</strong><small>Northwest experience</small></span>
             </div>
-            <p class="region-card-note">A decade in Prince Rupert and Kitimat built relationships that continue to shape our work across Western Canada.</p>
+            <p class="region-card-note">Our base moved to Hope in 2026. A decade of Northwest relationships in Prince Rupert and Kitimat continues to shape our work across Western Canada.</p>
           </div>
         </div>
       </div>
