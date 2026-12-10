@@ -44,20 +44,43 @@ function bigfoot_enqueue_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'bigfoot_enqueue_assets' );
 
+/** Build an in-page section URL that also works from standard WordPress pages. */
+function bigfoot_section_url( $section_id ) {
+	$section_id = sanitize_key( $section_id );
+	$fragment   = '#' . $section_id;
+
+	return is_front_page() ? $fragment : home_url( '/' . $fragment );
+}
+
+/** Make hash-only custom primary-menu links return to the landing page off-home. */
+function bigfoot_primary_menu_section_url( $atts, $item, $args, $depth ) {
+	if (
+		isset( $args->theme_location, $atts['href'] ) &&
+		'primary' === $args->theme_location &&
+		0 === strpos( $atts['href'], '#' ) &&
+		'#' !== $atts['href']
+	) {
+		$atts['href'] = bigfoot_section_url( substr( $atts['href'], 1 ) );
+	}
+
+	return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'bigfoot_primary_menu_section_url', 10, 4 );
+
 /** Default section navigation when a WordPress menu has not been assigned. */
 function bigfoot_primary_menu_fallback() {
 	$items = array(
-		'#services'             => __( 'Services', 'bigfoot-bds' ),
-		'#experience'           => __( 'Our experience', 'bigfoot-bds' ),
-		'#how-we-work'          => __( 'How we work', 'bigfoot-bds' ),
-		'#indigenous'           => __( 'Indigenous partnerships', 'bigfoot-bds' ),
-		'#partner-with-bigfoot' => __( 'Partner with Bigfoot', 'bigfoot-bds' ),
-		'#videos'               => __( 'Videos', 'bigfoot-bds' ),
-		'#contact'              => __( 'Contact', 'bigfoot-bds' ),
+		'services'             => __( 'Services', 'bigfoot-bds' ),
+		'experience'           => __( 'Our experience', 'bigfoot-bds' ),
+		'how-we-work'          => __( 'How we work', 'bigfoot-bds' ),
+		'indigenous'           => __( 'Indigenous partnerships', 'bigfoot-bds' ),
+		'partner-with-bigfoot' => __( 'Partner with Bigfoot', 'bigfoot-bds' ),
+		'videos'               => __( 'Videos', 'bigfoot-bds' ),
+		'contact'              => __( 'Contact', 'bigfoot-bds' ),
 	);
 	echo '<nav class="primary-nav" id="primary-nav" aria-label="' . esc_attr__( 'Main navigation', 'bigfoot-bds' ) . '">';
-	foreach ( $items as $url => $label ) {
-		echo '<a href="' . esc_attr( $url ) . '">' . esc_html( $label ) . '</a>';
+	foreach ( $items as $section_id => $label ) {
+		echo '<a href="' . esc_url( bigfoot_section_url( $section_id ) ) . '">' . esc_html( $label ) . '</a>';
 	}
 	echo '</nav>';
 }

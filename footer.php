@@ -1,7 +1,7 @@
 <?php /** Theme footer. */ ?>
   <footer class="site-footer">
     <div class="container footer-main">
-      <a class="footer-brand" href="#top" aria-label="Bigfootbds home"><img class="brand-logo" src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-logo.png') ); ?>" alt="" width="72" height="72"></a>
+      <a class="footer-brand" href="<?php echo esc_url( bigfoot_section_url( 'top' ) ); ?>" aria-label="Bigfootbds home"><img class="brand-logo" src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-logo.png') ); ?>" alt="" width="72" height="72"></a>
       <div class="footer-about">
         <h2>About Company</h2>
         <p>Hope, BC Canada</p>
@@ -13,15 +13,15 @@
       <div class="footer-links-wrap">
         <h2>Useful links</h2>
         <nav class="footer-links" aria-label="Useful links">
-          <a href="#top">Home</a>
-          <a href="#services">Business Services</a>
-          <a href="#experience">Our Experience</a>
-          <a href="#how-we-work">How We Work</a>
-          <a href="#indigenous">Indigenous Partnerships</a>
-          <a href="#partner-with-bigfoot">Partner With Bigfoot</a>
-          <a href="#videos">Videos</a>
-          <a href="#faq">FAQs</a>
-          <a href="#contact">Contact</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'top' ) ); ?>">Home</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'services' ) ); ?>">Business Services</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'experience' ) ); ?>">Our Experience</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'how-we-work' ) ); ?>">How We Work</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'indigenous' ) ); ?>">Indigenous Partnerships</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'partner-with-bigfoot' ) ); ?>">Partner With Bigfoot</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'videos' ) ); ?>">Videos</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'faq' ) ); ?>">FAQs</a>
+          <a href="<?php echo esc_url( bigfoot_section_url( 'contact' ) ); ?>">Contact</a>
         </nav>
       </div>
     </div>
