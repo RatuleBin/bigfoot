@@ -1478,3 +1478,12 @@ html.scroll-reveal-ready .video-card.is-visible:hover { transform: translate3d(0
 @media (max-width: 480px) {
   .section-pad { padding-block: 48px; }
 }
+
+/* Keep in-page destinations clear of the sticky header at each responsive size. */
+html { scroll-padding-top: 112px; }
+@media (max-width: 850px) {
+  html { scroll-padding-top: 108px; }
+}
+@media (max-width: 700px) {
+  html { scroll-padding-top: 100px; }
+}
