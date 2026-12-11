@@ -1,19 +1,14 @@
 <?php /** Theme footer. */ ?>
   <footer class="site-footer">
     <div class="container footer-main">
-      <a class="footer-brand" href="<?php echo esc_url( bigfoot_section_url( 'top' ) ); ?>" aria-label="Bigfootbds home"><img class="brand-logo" src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-logo.png') ); ?>" alt="" width="72" height="72"></a>
       <div class="footer-about">
-        <h2>About Company</h2>
-        <p>Hope, BC Canada</p>
-        <a href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>">Phone: <?php echo esc_html( bigfoot_phone() ); ?></a>
-        <a href="mailto:<?php echo esc_attr( bigfoot_email() ); ?>"><?php echo esc_html( bigfoot_email() ); ?></a>
-        <a href="mailto:leanne@bigfootbds.com">leanne@bigfootbds.com</a>
-        <a href="https://www.youtube.com/@BigfootBDS" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="footer-brand" href="<?php echo esc_url( bigfoot_section_url( 'top' ) ); ?>" aria-label="Bigfootbds home"><img class="brand-logo" src="<?php echo esc_url( bigfoot_asset('assets/bigfoot-logo.png') ); ?>" alt="" width="52" height="52"></a>
+        <p>Business development for contractors, Indigenous partners, and industrial businesses across Western Canada.</p>
+        <p>Hope, British Columbia</p>
       </div>
       <div class="footer-links-wrap">
-        <h2>Useful links</h2>
-        <nav class="footer-links" aria-label="Useful links">
-          <a href="<?php echo esc_url( bigfoot_section_url( 'top' ) ); ?>">Home</a>
+        <h2>Navigate</h2>
+        <nav class="footer-links" aria-label="Footer navigation">
           <a href="<?php echo esc_url( bigfoot_section_url( 'services' ) ); ?>">Business Services</a>
           <a href="<?php echo esc_url( bigfoot_section_url( 'experience' ) ); ?>">Our Experience</a>
           <a href="<?php echo esc_url( bigfoot_section_url( 'how-we-work' ) ); ?>">How We Work</a>
@@ -23,6 +18,13 @@
           <a href="<?php echo esc_url( bigfoot_section_url( 'faq' ) ); ?>">FAQs</a>
           <a href="<?php echo esc_url( bigfoot_section_url( 'contact' ) ); ?>">Contact</a>
         </nav>
+      </div>
+      <div class="footer-contact">
+        <h2>Contact</h2>
+        <a href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>"><?php echo esc_html( bigfoot_phone() ); ?></a>
+        <a href="mailto:<?php echo esc_attr( bigfoot_email() ); ?>"><?php echo esc_html( bigfoot_email() ); ?></a>
+        <a href="mailto:leanne@bigfootbds.com">leanne@bigfootbds.com</a>
+        <a href="https://www.youtube.com/@BigfootBDS" target="_blank" rel="noopener noreferrer">YouTube</a>
       </div>
     </div>
     <div class="container footer-bottom">
