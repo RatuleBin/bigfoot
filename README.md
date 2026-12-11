@@ -1,6 +1,6 @@
 # Bigfootbds WordPress Theme
 
-A classic WordPress theme based on current Bigfootbds site content. It keeps the public sections in one responsive landing page, uses the supplied circular Bigfootbds logo without a duplicate text wordmark, and includes a 12-second field-film edit with restrained animated captions over licensed British Columbia landscape footage.
+A classic WordPress theme based on current Bigfootbds site content. It keeps the public sections in one responsive landing page, uses the supplied circular Bigfootbds logo without a duplicate text wordmark, and features official Bigfootbds and AF Echo Bay YouTube videos that load only after a visitor activates their posters, alongside licensed British Columbia landscape footage in the hero.
 
 ## Install
 

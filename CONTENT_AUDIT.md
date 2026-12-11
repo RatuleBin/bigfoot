@@ -29,12 +29,12 @@ The sitemap also listed 19 `/elementskit-content/` component routes. They were r
 
 ## YouTube extension
 
-The redesign includes 12 researched full-video links and 14 recent Shorts, with local thumbnails. Bigfoot video embeds load only after an explicit click; the thumbnails link to the matching original videos. The archive is additional channel material, not a replacement for any of the six site pages.
+The redesign includes 12 researched full-video links and 14 recent Shorts, with matching local thumbnails except the AF Echo Bay partnership video, which uses its current official YouTube thumbnail. Bigfoot video embeds load only after an explicit click; the thumbnails link to the matching original videos. The archive is additional channel material, not a replacement for any of the six site pages.
 
 ## Content and behavior checks
 
 - Seven service rows, six homepage capability bullets, four FAQ items, 12 unique full-video IDs and 14 Shorts are in the page.
 - Partner inquiries use direct contact links, not an intake form. The general contact form keeps its required and optional fields and uses server-side validation in the WordPress theme.
-- The hero and short story film use licensed, clearly illustrative forest footage. No footage is presented as Bigfootbds staff, clients, or project work.
+- The hero uses licensed, clearly illustrative forest footage. The “A note from Bigfoot” feature and “A partnership in action” use the corresponding public YouTube videos, embedded only after a visitor activates the poster.
 - The static prototype's contact form opens an email draft and does not store visitor data. The WordPress contact form submits through `wp_mail()` after server-side validation.
 - The palette follows the supplied Bigfootbds logo: forest greens `#204C39` and `#295F48`, leaf green `#859F3D`, and gold `#F6DA76`. The exact gold is used for key accents. No pictographic emoji or decorative Unicode arrows are used.
