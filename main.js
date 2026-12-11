@@ -128,34 +128,6 @@
     else narrowViewport.addListener(handleViewport);
   }
 
-  // Local video clips do not fetch or play until the visitor asks for them.
-  document.querySelectorAll("[data-local-media]").forEach((media) => {
-    const frame = media.querySelector(".local-film-frame");
-    const video = media.querySelector("video.local-video");
-    const button = media.querySelector("[data-local-play]");
-    if (!frame || !video || !button) return;
-
-    button.addEventListener("click", async () => {
-      video.controls = true;
-      video.muted = true;
-      frame.classList.add("is-playing");
-      try {
-        await video.play();
-      } catch {
-        frame.classList.remove("is-playing");
-        video.controls = false;
-      }
-    });
-
-    video.addEventListener("ended", () => {
-      video.pause();
-      video.currentTime = 0;
-      video.controls = false;
-      frame.classList.remove("is-playing");
-      button.focus({ preventScroll: true });
-    });
-  });
-
   // Load privacy-enhanced YouTube embeds only on explicit activation.
   document.querySelectorAll("[data-youtube-play]").forEach((playLink) => {
     playLink.addEventListener("click", (event) => {
@@ -201,7 +173,7 @@
   // Nothing is hidden unless the observer is available and motion is allowed.
   if (!reduceMotion.matches && "IntersectionObserver" in window) {
     const revealGroups = [
-      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .local-film, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
+      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .quote-video, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
       [".service-row, .steps-list li, .video-card, .faq-item", 90],
     ];
     const revealNodes = new Map();
