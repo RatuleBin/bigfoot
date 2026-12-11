@@ -204,38 +204,6 @@
     }
   }
 
-  // A restrained pointer parallax adds depth to the landscape without
-  // affecting touch screens or visitors who prefer reduced motion.
-  const hero = document.querySelector(".hero");
-  const finePointer = window.matchMedia("(pointer: fine)");
-  if (hero && !reduceMotion.matches && finePointer.matches) {
-    let framePending = false;
-    let driftX = 0;
-    let driftY = 0;
-    const paintHeroDrift = () => {
-      hero.style.setProperty("--hero-drift-x", `${driftX}px`);
-      hero.style.setProperty("--hero-drift-y", `${driftY}px`);
-      framePending = false;
-    };
-    hero.addEventListener("pointermove", (event) => {
-      const bounds = hero.getBoundingClientRect();
-      driftX = ((event.clientX - bounds.left) / bounds.width - 0.5) * -10;
-      driftY = ((event.clientY - bounds.top) / bounds.height - 0.5) * -7;
-      if (!framePending) {
-        framePending = true;
-        window.requestAnimationFrame(paintHeroDrift);
-      }
-    }, { passive: true });
-    hero.addEventListener("pointerleave", () => {
-      driftX = 0;
-      driftY = 0;
-      if (!framePending) {
-        framePending = true;
-        window.requestAnimationFrame(paintHeroDrift);
-      }
-    }, { passive: true });
-  }
-
   const year = document.querySelector("#current-year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();

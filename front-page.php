@@ -20,7 +20,6 @@ get_header();
         </div>
         <div class="hero-foot">
           <p><span class="small-rule" aria-hidden="true"></span>Hope, BC <span class="foot-divider">/</span> Serving Western Canada</p>
-          <p class="hero-media-note">Illustrative landscape footage · Mixkit Free License</p>
           <button class="motion-toggle" id="hero-motion-toggle" type="button" aria-pressed="false" aria-label="Play background video">
             <svg class="icon-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.4 2.9c0-.58.66-.93 1.16-.6l7.25 4.6a.72.72 0 0 1 0 1.22l-7.25 4.6c-.5.33-1.16-.02-1.16-.6V2.9Z"/></svg>
             <svg class="icon-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg>
@@ -28,18 +27,17 @@ get_header();
           </button>
         </div>
       </div>
-      <a class="hero-scroll" href="#sectors"><span>Scroll to explore</span><i aria-hidden="true"></i></a>
     </section>
 
     <section class="sector-strip" id="sectors" aria-label="Sectors Bigfootbds works in">
-      <p class="sr-only">Sectors: energy, mining, infrastructure, construction, and industrial services.</p>
       <div class="sector-label">Sectors</div>
-      <div class="ticker-window" aria-hidden="true">
-        <div class="ticker-track">
-          <ul class="ticker-group"><li>Energy</li><li>Mining</li><li>Infrastructure</li><li>Construction</li><li>Industrial services</li></ul>
-          <ul class="ticker-group"><li>Energy</li><li>Mining</li><li>Infrastructure</li><li>Construction</li><li>Industrial services</li></ul>
-        </div>
-      </div>
+      <ul class="sector-list">
+        <li>Energy</li>
+        <li>Mining</li>
+        <li>Infrastructure</li>
+        <li>Construction</li>
+        <li>Industrial services</li>
+      </ul>
     </section>
 
     <section class="intro-section section-pad" id="what-we-do" aria-labelledby="what-title">
@@ -168,13 +166,6 @@ get_header();
               <p class="eyebrow">Regional experience</p>
               <span>British Columbia</span>
             </div>
-            <svg class="region-route" viewBox="0 0 620 250" aria-hidden="true">
-              <path class="region-contour" d="M26 170c64-87 128 25 188-31s101-113 167-61 103 43 213-38M21 204c61-82 128 22 187-25s104-100 169-48 102 39 222-35"/>
-              <path class="region-route-base" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
-              <path class="region-route-line" d="M106 164c85 54 127-54 214-22s101 75 186-47"/>
-              <circle class="region-point region-point-hope" cx="106" cy="164" r="10"/>
-              <circle class="region-point region-point-north" cx="506" cy="95" r="10"/>
-            </svg>
             <div class="region-locations">
               <span><strong>Hope</strong><small>Head office · 2026</small></span>
               <span><strong>Prince Rupert</strong><small>Northwest presence</small></span>
@@ -310,7 +301,6 @@ get_header();
     <span class="video-card-category">Business development · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=OWs-ZmuUCDw" target="_blank" rel="noopener noreferrer">Why Good Companies Keep Missing Great Opportunities</a></h4>
     <p>Winning work often starts before the tender: find the right project, meet decision-makers and get positioned early.</p>
-    <div class="video-card-meta"><span>1:04</span><a href="https://www.youtube.com/watch?v=OWs-ZmuUCDw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -325,7 +315,6 @@ get_header();
     <span class="video-card-category">Partnerships · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer">Partner With Bigfoot</a></h4>
     <p>A short introduction to referrals, teaming and joint ventures between organizations with the right fit.</p>
-    <div class="video-card-meta"><span>1:00</span><a href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -340,7 +329,6 @@ get_header();
     <span class="video-card-category">Project story · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">AF Echo Bay: Local Capability, Shared Opportunity</a></h4>
     <p>A partnership construction company from Gingolx, Nisga’a Territory, presented through its local capability and shared opportunity.</p>
-    <div class="video-card-meta"><span>1:21</span><a href="https://www.youtube.com/watch?v=pahDFShA_jk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
         </div>
@@ -359,7 +347,6 @@ get_header();
     <span class="video-card-category">Project brief · British Columbia</span>
     <h4><a href="https://www.youtube.com/watch?v=ndAiyhodpqo" target="_blank" rel="noopener noreferrer">North Coast Transmission Line: Who’s Building It and Where’s the Work?</a></h4>
     <p>As described in the video, the project is a roughly 440-km, 500-kV route between the Prince George area and Terrace. The brief also covers work packages and where contractors, suppliers and Indigenous businesses may want to pay attention.</p>
-    <div class="video-card-meta"><span>3:54</span><a href="https://www.youtube.com/watch?v=ndAiyhodpqo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -374,7 +361,6 @@ get_header();
     <span class="video-card-category">Project story · Northwest B.C.</span>
     <h4><a href="https://www.youtube.com/watch?v=qwmUomT8Yso" target="_blank" rel="noopener noreferrer">Ksi Lisims LNG — How Did This Happen?</a></h4>
     <p>Part one of a series on the Nisga’a Nation, the PRGT pipeline and the story behind the proposed Ksi Lisims LNG project.</p>
-    <div class="video-card-meta"><span>3:26</span><a href="https://www.youtube.com/watch?v=qwmUomT8Yso" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -389,7 +375,6 @@ get_header();
     <span class="video-card-category">Partner profile · McIntyre Crane &amp; Rigging</span>
     <h4><a href="https://www.youtube.com/watch?v=MXGw5egsAcc" target="_blank" rel="noopener noreferrer">Precision Promo with captions</a></h4>
     <p>A profile of crane, rigging and heavy-lift support for industrial, energy, infrastructure and construction work.</p>
-    <div class="video-card-meta"><span>0:55</span><a href="https://www.youtube.com/watch?v=MXGw5egsAcc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -404,7 +389,6 @@ get_header();
     <span class="video-card-category">Technology profile · NextGen</span>
     <h4><a href="https://www.youtube.com/watch?v=_Q3seKPPGfo" target="_blank" rel="noopener noreferrer">NextGen Wastewater Treatment: Compact Technology, Big Impact</a></h4>
     <p>A containerized treatment approach discussed for remote communities, work camps and industrial sites, with site requirements to be assessed.</p>
-    <div class="video-card-meta"><span>1:34</span><a href="https://www.youtube.com/watch?v=_Q3seKPPGfo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -419,7 +403,6 @@ get_header();
     <span class="video-card-category">Company introduction · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=4raZMKiTkEA" target="_blank" rel="noopener noreferrer">The Power of Connection</a></h4>
     <p>A short introduction to Bigfoot’s work across infrastructure, construction, energy, Indigenous partnerships and emerging technologies.</p>
-    <div class="video-card-meta"><span>1:27</span><a href="https://www.youtube.com/watch?v=4raZMKiTkEA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -434,7 +417,6 @@ get_header();
     <span class="video-card-category">Company introduction · Bigfootbds</span>
     <h4><a href="https://www.youtube.com/watch?v=dOLFpUw2Bk0" target="_blank" rel="noopener noreferrer">Connecting People &amp; Opportunities</a></h4>
     <p>Bigfoot’s introduction to its work connecting businesses, Indigenous partners and opportunities across Western Canada.</p>
-    <div class="video-card-meta"><span>1:03</span><a href="https://www.youtube.com/watch?v=dOLFpUw2Bk0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -449,7 +431,6 @@ get_header();
     <span class="video-card-category">Safety culture · Swilly</span>
     <h4><a href="https://www.youtube.com/watch?v=hYWYnqwcsw0" target="_blank" rel="noopener noreferrer">Safety Talk (Full Version)</a></h4>
     <p>A full-length crew safety song, with a call for workers to share safe, funny toolbox-talk clips for a community video.</p>
-    <div class="video-card-meta"><span>2:47</span><a href="https://www.youtube.com/watch?v=hYWYnqwcsw0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
 <article class="video-card">
@@ -464,7 +445,6 @@ get_header();
     <span class="video-card-category">Bigfoot perspective · Steven Williams</span>
     <h4><a href="https://www.youtube.com/watch?v=3objFi_F11k" target="_blank" rel="noopener noreferrer">I Wrote About This Before the Trade War</a></h4>
     <p>A broader reflection on Canadian competition, trade dependence and infrastructure, alongside Steven Williams’ book, Monopoly Nation .</p>
-    <div class="video-card-meta"><span>6:21</span><a href="https://www.youtube.com/watch?v=3objFi_F11k" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
   </div>
 </article>
           </div>
@@ -566,7 +546,7 @@ get_header();
             <label class="form-field form-field-wide"><span>What are you working on? <b>*</b></span><textarea name="project" rows="3" required></textarea></label>
             <div class="form-submit-row">
               <button class="button button-gold" type="submit">Send Message</button>
-              <p class="form-note">Your information is sent securely to the Bigfootbds team.</p>
+              <p class="form-note">We read every message and reply directly, usually within one business day.</p>
             </div>
           </form>
         </div>

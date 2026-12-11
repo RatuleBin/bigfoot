@@ -27,7 +27,6 @@
       <p>Hope, BC <span>Serving Western Canada</span></p>
       <div class="utility-links">
         <a href="mailto:<?php echo esc_attr( bigfoot_email() ); ?>"><?php echo esc_html( bigfoot_email() ); ?></a>
-        <span class="utility-support">Contact for support</span>
         <a href="tel:<?php echo esc_attr( preg_replace( '/[^+0-9]/', '', bigfoot_phone() ) ); ?>"><?php echo esc_html( bigfoot_phone() ); ?></a>
       </div>
     </div>
