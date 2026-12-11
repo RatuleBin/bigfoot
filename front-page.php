@@ -114,6 +114,20 @@ get_header();
             <p>Who is winning, who is buying, and what it takes to be in the conversation.</p>
           </li>
         </ol>
+        <aside class="service-feature-video" aria-labelledby="service-video-title">
+          <div class="youtube-frame-wrap service-video-frame" data-youtube-frame data-youtube-id="OWs-ZmuUCDw" data-youtube-title="Why Good Companies Keep Missing Great Opportunities">
+            <img src="<?php echo esc_url( bigfoot_asset( 'assets/videos/OWs-ZmuUCDw.jpg' ) ); ?>" alt="" loading="lazy" decoding="async">
+            <a class="youtube-play" href="https://www.youtube.com/watch?v=OWs-ZmuUCDw" target="_blank" rel="noopener noreferrer" data-youtube-play data-youtube-id="OWs-ZmuUCDw" data-youtube-title="Why Good Companies Keep Missing Great Opportunities" aria-label="Play video: Why Good Companies Keep Missing Great Opportunities">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
+            </a>
+            <span class="youtube-duration">1:04</span>
+          </div>
+          <div class="service-video-copy">
+            <p class="eyebrow">Business development in practice · 1:04</p>
+            <h3 id="service-video-title">Why good companies keep missing great opportunities</h3>
+            <p>Winning work often starts before a tender: find the right-fit project, connect with decision-makers, and get positioned early.</p>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -243,8 +257,21 @@ get_header();
             </div>
           </div>
         </div>
-
-
+        <aside class="partner-video-feature" aria-labelledby="partner-video-title">
+          <div class="youtube-frame-wrap partner-video-frame" data-youtube-frame data-youtube-id="DaiufPQTqlU" data-youtube-title="Partner With Bigfoot | Bigfoot Business Development Strategies">
+            <img src="<?php echo esc_url( bigfoot_asset( 'assets/videos/DaiufPQTqlU.jpg' ) ); ?>" alt="" loading="lazy" decoding="async">
+            <a class="youtube-play" href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer" data-youtube-play data-youtube-id="DaiufPQTqlU" data-youtube-title="Partner With Bigfoot | Bigfoot Business Development Strategies" aria-label="Play video: Partner With Bigfoot">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9 6.2a1.1 1.1 0 0 1 0 1.8l-9 6.2c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg>
+            </a>
+            <span class="youtube-duration">1:00</span>
+          </div>
+          <div class="partner-video-copy">
+            <p class="eyebrow">Partnering in practice · 1:00</p>
+            <h3 id="partner-video-title">What could we build together?</h3>
+            <p>The official Bigfootbds partner video introduces how organizations can bring complementary expertise and relationships into shared opportunities.</p>
+            <a class="text-link" href="https://www.youtube.com/watch?v=DaiufPQTqlU" target="_blank" rel="noopener noreferrer">Watch on YouTube <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </aside>
       </div>
     </section>
 

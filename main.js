@@ -173,7 +173,7 @@
   // Nothing is hidden unless the observer is available and motion is allowed.
   if (!reduceMotion.matches && "IntersectionObserver" in window) {
     const revealGroups = [
-      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .quote-video, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
+      [".intro-heading, .intro-detail, .section-heading, .quote-copy, .quote-video, .service-feature-video, .indigenous-copy, .indigenous-detail, .partner-intro, .partner-models, .partner-video-feature, .experience-copy, .region-card, .featured-video, .faq-intro, .contact-message, .contact-direct, .contact-form-wrap", 0],
       [".service-row, .steps-list li, .video-card, .faq-item", 90],
     ];
     const revealNodes = new Map();

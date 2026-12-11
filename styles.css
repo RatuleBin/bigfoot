@@ -1516,3 +1516,56 @@ html { scroll-padding-top: 112px; }
   .partner-contact-line a { flex: 1 1 auto; }
   .quote-video figcaption { font-size: 11px; }
 }
+
+/* Place channel media beside the service and partnership content it explains. */
+.service-feature-video {
+  display: grid;
+  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 42px);
+  margin-top: 32px;
+  padding: clamp(18px, 2.7vw, 30px);
+  border: 1px solid rgba(32,76,57,.12);
+  border-radius: 6px;
+  background: rgba(252,251,247,.7);
+}
+.service-feature-video .youtube-frame-wrap,
+.partner-video-feature .youtube-frame-wrap { border-radius: 5px; box-shadow: 0 12px 30px rgba(16,41,31,.13); }
+.service-video-copy h3,
+.partner-video-copy h3 {
+  margin: 9px 0 10px;
+  color: var(--forest);
+  font-size: clamp(23px, 2.8vw, 34px);
+  font-weight: 620;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.service-video-copy > p:not(.eyebrow),
+.partner-video-copy > p:not(.eyebrow) { max-width: 590px; margin: 0; color: var(--copy); font-size: 14px; line-height: 1.65; }
+.service-video-copy > .eyebrow,
+.partner-video-copy > .eyebrow { margin: 0; }
+.partner-video-feature {
+  display: grid;
+  grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 60px);
+  margin-top: 38px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(32,76,57,.16);
+}
+.partner-video-copy .text-link { margin-top: 16px; }
+
+@media (max-width: 700px) {
+  .service-feature-video,
+  .partner-video-feature { grid-template-columns: 1fr; gap: 18px; }
+  .service-feature-video { padding: 20px; }
+  .service-video-frame,
+  .partner-video-frame { width: min(100%, 560px); }
+  .partner-video-feature { margin-top: 28px; padding-top: 24px; }
+}
+@media (max-width: 480px) {
+  .service-feature-video { padding: 16px; }
+  .service-video-copy h3,
+  .partner-video-copy h3 { font-size: 25px; }
+}
